@@ -71,7 +71,7 @@ export default {
       },
       fontFamily: {
         sans: [
-          "Noto Sans JP Variable",
+          "MOBO",
           "Hiragino Kaku Gothic ProN",
           "Hiragino Sans",
           "Yu Gothic",
@@ -80,7 +80,11 @@ export default {
         ],
         en: [
           "Poppins",
-          "Noto Sans JP Variable",
+          "MOBO",
+          "Hiragino Kaku Gothic ProN",
+          "Hiragino Sans",
+          "Yu Gothic",
+          "Meiryo",
           "Helvetica Neue",
           "Arial",
           "sans-serif",

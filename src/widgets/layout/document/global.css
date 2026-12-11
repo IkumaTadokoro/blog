@@ -1,5 +1,4 @@
 @import "@fontsource-variable/geist-mono";
-@import "@fontsource-variable/noto-sans-jp";
 @import "@fontsource/poppins/latin-400.css";
 @import "@fontsource/poppins/latin-500.css";
 @import "@fontsource/poppins/latin-600.css";
@@ -9,6 +8,48 @@
 @import "tailwindcss";
 @config "../../../../tailwind.config.mjs";
 @plugin "@tailwindcss/typography";
+
+/* Body text uses MOBO SemiBold. Headings and other bold text use MOBO Bold.
+   Weight 400/500 map to the SemiBold file; 600+ map to the Bold file. */
+@font-face {
+  font-family: "MOBO";
+  src: url("/fonts/mobo/MOBO-SemiBold.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MOBO";
+  src: url("/fonts/mobo/MOBO-SemiBold.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MOBO";
+  src: url("/fonts/mobo/MOBO-Bold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MOBO";
+  src: url("/fonts/mobo/MOBO-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MOBO";
+  src: url("/fonts/mobo/MOBO-Bold.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
 
 .dark .invert-theme,
 .dark-theme .invert-theme,
@@ -461,8 +502,8 @@
 }
 
 @theme {
-  --font-sans: "Noto Sans JP Variable", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
-  --font-en: "Poppins", "Noto Sans JP Variable", "Helvetica Neue", Arial, sans-serif;
+  --font-sans: "MOBO", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+  --font-en: "Poppins", "MOBO", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", Meiryo, "Helvetica Neue", Arial, sans-serif;
   --font-mono: "Geist Mono Variable", monospace;
 
   --text-heading-72: 72px;
@@ -867,6 +908,8 @@
 @layer base {
   body {
     font-family: var(--font-sans);
+    /* MOBO has no italic face. Keep oblique synthesis, but do not faux-bold. */
+    font-synthesis-weight: none;
   }
 
   h1,
