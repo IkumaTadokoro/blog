@@ -908,6 +908,7 @@
 @layer base {
   body {
     font-family: var(--font-sans);
+    color: var(--foreground);
     /* MOBO has no italic face. Keep oblique synthesis, but do not faux-bold. */
     font-synthesis-weight: none;
   }

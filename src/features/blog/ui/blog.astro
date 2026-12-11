@@ -15,7 +15,7 @@ const { entry } = Astro.props;
 const { Content, headings } = await render(entry);
 ---
 
-<article class="prose mx-auto break-all">
+<article class="prose article-body mx-auto">
   <div class="my-6">
     <Link href="/blog">
       <span class="text-muted">
@@ -36,9 +36,7 @@ const { Content, headings } = await render(entry);
     </Link>
   </div>
   <hgroup class="space-y-1">
-    <h1
-      class="!text-2xl text-foreground text-heading-20 sm:text-heading-32 font-bold break-all tracking-widest !leading-relaxed my-0!"
-    >
+    <h1 class="article-title font-bold">
       {entry.data.title}
     </h1>
     <Time date={entry.data.publishDate} align="left" />

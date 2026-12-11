@@ -9,10 +9,10 @@
 }
 
 .prose {
-  --fg-light: #888;
-  --fg: #555;
-  --fg-deep: #222;
-  --fg-deeper: #000;
+  --fg-light: #878787;
+  --fg: #1a1a1a;
+  --fg-deep: #1a1a1a;
+  --fg-deeper: #1a1a1a;
   color: var(--fg);
   max-width: var(--prose-max-width);
   font-size: 0.9rem;
@@ -632,4 +632,259 @@ h6:focus .header-anchor {
 .footnotes {
   margin-top: 4em;
   margin-bottom: 2em;
+}
+
+/* Article typography B: 144/n. Body 16/32, tracking 0.03em, measure 608px.
+   MOBO stays on the existing family setup. Do not enable palt. */
+.article-body {
+  --fs-title: 36px;
+  --lh-title: 48px;
+  --fs-h2: 24px;
+  --lh-h2: 40px;
+  --fs-h3: 18px;
+  --lh-h3: 32px;
+  --fs-body: 16px;
+  --lh-body: 32px;
+  --fs-meta: 14.4px;
+  --fs-cap: 13.09px;
+  --fs-small: 12px;
+  width: min(608px, 100%);
+  max-width: 608px;
+  min-width: 0;
+  font-size: var(--fs-body);
+  line-height: 2;
+  letter-spacing: 0.03em;
+  color: var(--foreground);
+  line-break: strict;
+  overflow-wrap: break-word;
+}
+
+.article-body a {
+  overflow-wrap: anywhere;
+}
+
+.article-body .expressive-code,
+.article-body pre,
+.article-body figure,
+.article-body img,
+.article-body iframe,
+.article-body video {
+  max-width: 100%;
+  min-width: 0;
+}
+
+.article-body .article-title {
+  font-family: var(--font-en);
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 36px;
+  letter-spacing: 0.02em;
+  color: var(--foreground);
+  margin: 0 0 8px;
+  word-break: auto-phrase;
+}
+
+@media (min-width: 640px) {
+  .article-body .article-title {
+    font-size: var(--fs-title);
+    line-height: var(--lh-title);
+  }
+}
+
+.article-body time {
+  font-size: var(--fs-meta);
+  line-height: 24px;
+  letter-spacing: 0.02em;
+  color: #878787;
+}
+
+.article-body p {
+  margin-top: 0;
+  margin-bottom: 24px;
+}
+
+.article-body h2 {
+  font-size: var(--fs-h2);
+  line-height: var(--lh-h2);
+  letter-spacing: 0.02em;
+  font-weight: 700;
+  color: var(--foreground);
+  margin-top: 64px;
+  margin-bottom: 16px;
+  word-break: auto-phrase;
+}
+
+.article-body h3 {
+  font-size: var(--fs-h3);
+  line-height: var(--lh-h3);
+  letter-spacing: 0.02em;
+  font-weight: 700;
+  color: var(--foreground);
+  margin-top: 40px;
+  margin-bottom: 8px;
+  word-break: auto-phrase;
+}
+
+.article-body h4 {
+  letter-spacing: 0.02em;
+  color: var(--foreground);
+  margin-top: 40px;
+  margin-bottom: 8px;
+}
+
+.article-body :is(ul, ol, pre, blockquote, figure, table, hr, .expressive-code) {
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+.article-body :is(h2, h3, h4) + p {
+  margin-top: 0;
+}
+
+.article-body li {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.article-body li + li {
+  margin-top: 8px;
+}
+
+.article-body ul > li::before {
+  background-color: var(--foreground);
+  top: 13px;
+}
+
+.article-body ol > li::before {
+  color: var(--muted);
+}
+
+.article-body :not(pre) > code {
+  font-size: var(--fs-cap);
+  line-height: 1;
+  letter-spacing: 0;
+  font-weight: 400;
+  background-color: rgb(26 26 26 / 0.05);
+  border-radius: 2px;
+}
+
+.article-body pre,
+.article-body .expressive-code pre {
+  letter-spacing: 0;
+  border-radius: 0;
+}
+
+.article-body pre {
+  background: #f5f4ef;
+  color: #1a1a1a;
+  border: 1px solid #d0ccb4;
+  padding: 16px 24px;
+  font-size: var(--fs-cap);
+  line-height: 24px;
+}
+
+.article-body .expressive-code pre {
+  margin: 0;
+  padding: 0;
+  background: var(--ec-codeBg, #f5f4ef);
+  border: 1px solid var(--ec-brdCol, #d0ccb4);
+  color: unset;
+  font-size: unset;
+  line-height: unset;
+}
+
+.article-body .expressive-code :is(pre, code, .ec-line) {
+  letter-spacing: 0;
+}
+
+.article-body .expressive-code .copy .feedback {
+  background-color: #5a7a32;
+  color: #ffffff;
+}
+
+.article-body .expressive-code .copy:has(.feedback.show) button::after {
+  background-color: #5a7a32;
+}
+
+.article-body blockquote {
+  margin-left: 0;
+  margin-right: 0;
+  padding: 0 0 0 24px;
+  border: 0;
+  border-left: 2px solid var(--foreground);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #202020;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 2;
+  quotes: none;
+}
+
+.article-body blockquote > * {
+  opacity: 1;
+}
+
+.article-body blockquote p::before,
+.article-body blockquote p::after {
+  content: none;
+}
+
+.article-body figcaption {
+  font-size: var(--fs-cap);
+  line-height: 24px;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  margin-top: 8px;
+}
+
+.article-body .footnotes {
+  margin-top: 64px;
+  font-size: var(--fs-cap);
+  line-height: 24px;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+
+.article-body small,
+.article-body .footnotes h2 {
+  font-size: var(--fs-small);
+  line-height: 24px;
+  letter-spacing: 0.04em;
+}
+
+.article-body img,
+.article-body video,
+.article-body iframe,
+.article-body p > img {
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+html[data-theme="dark"] .article-body time {
+  color: hsl(0 0% 62%);
+}
+
+html[data-theme="dark"] .article-body :not(pre) > code {
+  background-color: rgb(237 237 233 / 0.1);
+  color: var(--foreground);
+}
+
+html[data-theme="dark"] .article-body pre {
+  background: #1f1f1f;
+  color: #e8e6e3;
+  border-color: #3a3a3a;
+}
+
+html[data-theme="dark"] .article-body .expressive-code pre {
+  background: var(--ec-codeBg, #1f1f1f);
+  border-color: var(--ec-brdCol, #3a3a3a);
+  color: unset;
+}
+
+html[data-theme="dark"] .article-body blockquote {
+  color: #b5b5b5;
+  border-left-color: var(--foreground);
+  background: transparent;
 }
