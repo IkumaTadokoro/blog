@@ -21,7 +21,7 @@ const { title, publishDate } = Astro.props;
       </h2>
       <Time date={publishDate} />
     </hgroup>
-    <article class={"break-all prose"}>
+    <article class="prose article-body">
       <slot name="slide" />
       <slot name="content" />
     </article>
