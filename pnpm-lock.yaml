@@ -42,9 +42,6 @@ importers:
       '@fontsource-variable/geist-mono':
         specifier: 5.3.0
         version: 5.3.0
-      '@fontsource-variable/noto-sans-jp':
-        specifier: 5.3.1
-        version: 5.3.1
       '@fontsource/poppins':
         specifier: 5.3.0
         version: 5.3.0
@@ -886,9 +883,6 @@ packages:
 
   '@fontsource-variable/geist-mono@5.3.0':
     resolution: {integrity: sha512-vBbuwDEo9AkrqADMXOrlAR3DFcJi4/JxeuU43FoiQERnNwsfXNnvxvReZG02cQKmyk4DZkZdBZX3oTDvy2zBAw==}
-
-  '@fontsource-variable/noto-sans-jp@5.3.1':
-    resolution: {integrity: sha512-/anGvJFc5y36f8DJ+3TSh2+KAvaRLA9PaLUMvneeY5s4j8m+8X4F3lE/sjTuG9YI5BX4sykvCk4TuJMG7ecMRQ==}
 
   '@fontsource/poppins@5.3.0':
     resolution: {integrity: sha512-cms1nM7U6SN8epIV1WMVOV8VsA645aSm3wHfzIQnkk188U341ThbJGSl2Sv54V29gnDbT2arMPfLzvVIIVCceQ==}
@@ -4604,8 +4598,6 @@ snapshots:
       - canvas
 
   '@fontsource-variable/geist-mono@5.3.0': {}
-
-  '@fontsource-variable/noto-sans-jp@5.3.1': {}
 
   '@fontsource/poppins@5.3.0': {}
 
