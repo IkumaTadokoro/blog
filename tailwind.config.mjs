@@ -72,6 +72,7 @@ export default {
       },
       fontFamily: {
         sans: [
+          "Poppins",
           "MOBO",
           "Hiragino Kaku Gothic ProN",
           "Hiragino Sans",
