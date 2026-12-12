@@ -634,14 +634,14 @@ h6:focus .header-anchor {
   margin-bottom: 2em;
 }
 
-/* Article typography B: 144/n. Body 16/32, tracking 0.03em, measure 608px.
-   MOBO stays on the existing family setup. Do not enable palt. */
+/* Article typography. Body 16/32, tracking 0.03em, measure 608px.
+   h2/h3 use the mobile sizes here and step up at 640px. Do not enable palt. */
 .article-body {
   --fs-title: 36px;
   --lh-title: 48px;
   --fs-h2: 24px;
-  --lh-h2: 40px;
-  --fs-h3: 18px;
+  --lh-h2: 36px;
+  --fs-h3: 19px;
   --lh-h3: 32px;
   --fs-body: 16px;
   --lh-body: 32px;
@@ -685,6 +685,13 @@ h6:focus .header-anchor {
 }
 
 @media (min-width: 640px) {
+  .article-body {
+    --fs-h2: 26px;
+    --lh-h2: 40px;
+    --fs-h3: 20px;
+    --lh-h3: 32px;
+  }
+
   .article-body .article-title {
     font-size: var(--fs-title);
     line-height: var(--lh-title);
