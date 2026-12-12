@@ -9,11 +9,12 @@
 @config "../../../../tailwind.config.mjs";
 @plugin "@tailwindcss/typography";
 
-/* Body text uses MOBO SemiBold. Headings and other bold text use MOBO Bold.
-   Weight 400/500 map to the SemiBold file; 600+ map to the Bold file. */
+/* Body text uses MOBO Regular. Headings and bold text use MOBO Bold.
+   Weight 500 is unused on published pages, so it shares Regular.
+   600+ map to Bold. SemiBold is not shipped. */
 @font-face {
   font-family: "MOBO";
-  src: url("/fonts/mobo/MOBO-SemiBold.woff2") format("woff2");
+  src: url("/fonts/mobo/MOBO-Regular.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -21,7 +22,7 @@
 
 @font-face {
   font-family: "MOBO";
-  src: url("/fonts/mobo/MOBO-SemiBold.woff2") format("woff2");
+  src: url("/fonts/mobo/MOBO-Regular.woff2") format("woff2");
   font-weight: 500;
   font-style: normal;
   font-display: swap;

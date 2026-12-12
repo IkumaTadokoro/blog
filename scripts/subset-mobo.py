@@ -10,9 +10,10 @@ The official OTFs are large, so the site ships a subset:
 
 Historical and vertical alternates (jp78, hojo, vert, …) are dropped.
 They do not add characters, only extra glyphs. Pass the directory that
-contains MOBO-SemiBold.otf and MOBO-Bold.otf.
+contains MOBO-Regular.otf and MOBO-Bold.otf.
 
-Requires fontTools with brotli (pyftsubset).
+The site maps font-weight 400 and 500 to Regular, and 600+ to Bold.
+SemiBold is not shipped. Requires fontTools with brotli (pyftsubset).
 """
 
 from __future__ import annotations
@@ -44,7 +45,8 @@ TEXT_SUFFIXES = {
     ".yml",
     ".yaml",
 }
-WEIGHTS = ("SemiBold", "Bold")
+# 500 is unused on the site, so SemiBold is not shipped.
+WEIGHTS = ("Regular", "Bold")
 
 
 def jisx0208() -> set[int]:
@@ -132,7 +134,7 @@ def main() -> None:
     parser.add_argument(
         "source",
         type=pathlib.Path,
-        help="Directory containing MOBO-SemiBold.otf and MOBO-Bold.otf",
+        help="Directory containing MOBO-Regular.otf and MOBO-Bold.otf",
     )
     parser.add_argument(
         "--out",
@@ -141,11 +143,16 @@ def main() -> None:
     )
     args = parser.parse_args()
 
-    cmap_font = TTFont(args.source / "MOBO-SemiBold.otf")
-    cmap = set(cmap_font.getBestCmap())
-    cmap_font.close()
-    covered = sorted(required_codepoints() & cmap)
-    print(f"subsetting {len(covered)} characters")
+    required = required_codepoints()
+    cmaps = {}
+    for weight in WEIGHTS:
+        font = TTFont(args.source / f"MOBO-{weight}.otf")
+        cmaps[weight] = set(font.getBestCmap())
+        font.close()
+    shared = set.intersection(*(cmaps[weight] for weight in WEIGHTS))
+    covered = sorted(required & shared)
+    missing = sorted(required - shared)
+    print(f"subsetting {len(covered)} characters ({len(missing)} required glyphs absent from the source)")
     for weight in WEIGHTS:
         dest = args.out / f"MOBO-{weight}.woff2"
         subset(args.source / f"MOBO-{weight}.otf", dest, covered)
