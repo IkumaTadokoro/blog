@@ -6,13 +6,19 @@
 			"core": "/fonts/mobo/mobo-regular-00-f3e8e71f.woff2"
 		},
 		{
+			"name": "SemiBold",
+			"cssWeight": 600,
+			"core": "/fonts/mobo/mobo-semibold-00-5000b32f.woff2"
+		},
+		{
 			"name": "Bold",
 			"cssWeight": 700,
 			"core": "/fonts/mobo/mobo-bold-00-9e0f72d5.woff2"
 		}
 	],
-	"restCss": "/fonts/mobo/mobo-rest-ebbb900f.css",
+	"restCss": "/fonts/mobo/mobo-rest-7f80246e.css",
 	"chunks": 60,
 	"regularCore": "/fonts/mobo/mobo-regular-00-f3e8e71f.woff2",
+	"semiBoldCore": "/fonts/mobo/mobo-semibold-00-5000b32f.woff2",
 	"boldCore": "/fonts/mobo/mobo-bold-00-9e0f72d5.woff2"
 }

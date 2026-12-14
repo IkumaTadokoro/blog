@@ -731,7 +731,6 @@ h6:focus .header-anchor {
   font-size: var(--fs-h2);
   line-height: var(--lh-h2);
   letter-spacing: 0.02em;
-  font-weight: 700;
   color: var(--foreground);
   margin-top: 64px;
   margin-bottom: 16px;
@@ -742,7 +741,6 @@ h6:focus .header-anchor {
   font-size: var(--fs-h3);
   line-height: var(--lh-h3);
   letter-spacing: 0.02em;
-  font-weight: 700;
   color: var(--foreground);
   margin-top: 40px;
   margin-bottom: 8px;
@@ -754,6 +752,14 @@ h6:focus .header-anchor {
   color: var(--foreground);
   margin-top: 40px;
   margin-bottom: 8px;
+}
+
+/* Weight 600 selects Poppins 600 for Latin and the MOBO SemiBold chunks
+   for Japanese. font-synthesis is off so a missing face is not faked. */
+.article-body :is(h2, h3, h4) {
+  font-family: var(--font-en);
+  font-weight: 600;
+  font-synthesis: none;
 }
 
 .article-body :is(pre, blockquote, figure, table, hr, .expressive-code) {
