@@ -8,6 +8,14 @@ const yearLabel =
   publishedYear >= currentYear
     ? publishedYear
     : `${publishedYear} - ${currentYear}`;
+
+interface Props {
+  class?: string;
+}
+
+const { class: className } = Astro.props;
 ---
 
-<p class="text-xs text-muted font-en">{`© ${yearLabel} ${author}`}</p>
+<p class:list={["text-muted font-en", className ?? "text-xs"]}>
+  {`© ${yearLabel} ${author}`}
+</p>
