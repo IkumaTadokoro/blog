@@ -1,0 +1,54 @@
+---
+import fonts from "../../../shared/config/mobo-fonts.json";
+
+const path = Astro.url.pathname;
+// Article and talk pages put Japanese in a bold title above the fold.
+// The home page and the blog index only need Regular for body copy.
+const preloadBold = path.startsWith("/talk") || /^\/blog\/.+/.test(path);
+---
+
+<link
+  rel="preload"
+  href={fonts.regularCore}
+  as="font"
+  type="font/woff2"
+  crossorigin
+  fetchpriority="high"
+/>
+{
+  preloadBold && (
+    <link
+      rel="preload"
+      href={fonts.boldCore}
+      as="font"
+      type="font/woff2"
+      crossorigin
+      fetchpriority="high"
+    />
+  )
+}
+<link
+  id="mobo-rest"
+  rel="stylesheet"
+  href={fonts.restCss}
+  media="print"
+  fetchpriority="low"
+/>
+<script is:inline data-astro-rerun>
+  (function () {
+    var link = document.getElementById("mobo-rest");
+    if (!link || link.media === "all") return;
+    function apply() {
+      // Tail slices start only after the preloaded core faces finish,
+      // so they do not share bandwidth with the above-the-fold font.
+      var ready = document.fonts && document.fonts.ready;
+      if (ready) ready.then(function () { link.media = "all"; });
+      else link.media = "all";
+    }
+    if (link.sheet) apply();
+    else link.addEventListener("load", apply);
+  })();
+</script>
+<noscript>
+  <link rel="stylesheet" href={fonts.restCss} />
+</noscript>

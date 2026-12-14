@@ -4,6 +4,7 @@ import "./global.css";
 import { ClientRouter } from "astro:transitions";
 import ThemeProvider from "../../../features/select-theme/ui/theme-provider/index.astro";
 import { SITE } from "../../../shared/config/site";
+import FontPreload from "./font-preload.astro";
 import Footer from "./footer/index.astro";
 import Header from "./header/index.astro";
 import ogImage from "./ogp.png";
@@ -30,6 +31,7 @@ const ogp = new URL(ogImage.src, Astro.site?.origin as string);
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <FontPreload />
     <meta name="description" content={pageDescription} />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={SITE.title} />

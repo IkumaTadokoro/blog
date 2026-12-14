@@ -74,6 +74,7 @@ export default {
         sans: [
           "Poppins",
           "MOBO",
+          "MOBO Fallback",
           "Hiragino Kaku Gothic ProN",
           "Hiragino Sans",
           "Yu Gothic",
@@ -83,6 +84,7 @@ export default {
         en: [
           "Poppins",
           "MOBO",
+          "MOBO Fallback",
           "Hiragino Kaku Gothic ProN",
           "Hiragino Sans",
           "Yu Gothic",
