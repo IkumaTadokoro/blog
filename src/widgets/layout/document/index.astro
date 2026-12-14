@@ -3,17 +3,22 @@ import "./globalStyles.css";
 import "./global.css";
 import ThemeProvider from "../../../features/select-theme/ui/theme-provider/index.astro";
 import { SITE } from "../../../shared/config/site";
+import {
+  DEFAULT_OG_IMAGE_PATH,
+  SQUARE_LOGO_IMAGE_PATH,
+} from "../../../shared/og/meta";
 import FontPreload from "./font-preload.astro";
 import Footer from "./footer/index.astro";
 import Header from "./header/index.astro";
-import ogImage from "./ogp.png";
 
 type Props = {
   title?: string;
   description?: string;
+  /** og:image に使う画像のパス（例: /og/xxx.png）。省略時はサイト共通の画像。 */
+  ogImagePath?: string;
 };
 
-const { title, description } = Astro.props as Props;
+const { title, description, ogImagePath } = Astro.props as Props;
 
 const pageTitle = title ?? Astro.url.pathname.replace(/^\/|\/$/g, "");
 const pageDescription = description ?? SITE.description;
@@ -22,7 +27,8 @@ const pageTitlePrefixed = pageTitle
   : SITE.title;
 
 const url = new URL(Astro.url.pathname, Astro.site);
-const ogp = new URL(ogImage.src, Astro.site?.origin as string);
+const ogp = new URL(ogImagePath ?? DEFAULT_OG_IMAGE_PATH, Astro.site);
+const twitterImage = new URL(SQUARE_LOGO_IMAGE_PATH, Astro.site);
 ---
 
 <!doctype html>
@@ -38,7 +44,10 @@ const ogp = new URL(ogImage.src, Astro.site?.origin as string);
     <meta property="og:title" content={pageTitlePrefixed} />
     <meta property="og:description" content={pageDescription} />
     <meta property="og:image" content={ogp} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary" />
+    <meta name="twitter:image" content={twitterImage} />
     <meta name="twitter:creator" content="@ikumatdkr" />
     <title>{pageTitlePrefixed}</title>
     <link rel="icon" href="/favicon.ico" />
