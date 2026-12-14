@@ -13,7 +13,9 @@ const { variant = "default" } = Astro.props;
 <header class="pb-4 sm:pb-0 sm:sticky sm:top-0">
   <nav class="flex items-center justify-between mx-auto mt-4 sm:my-4 px-4">
     <SiteLogo />
-    {variant !== "article" && (
+    {variant === "article" ? (
+      <ThemeSelector size="comfortable" />
+    ) : (
     <div class="flex items-center gap-4">
       <div class="flex items-center gap-4 pr-4 border-r border-hairline">
         <a href="https://github.com/IkumaTadokoro" target="_blank" class="text-foreground/80">
