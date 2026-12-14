@@ -1,0 +1,30 @@
+/* External-link favicons injected into article markdown. */
+.article-body a .link-favicon-lead {
+	display: inline-flex;
+	align-items: center;
+	vertical-align: middle;
+	gap: 0.28em;
+	white-space: nowrap;
+	max-width: 100%;
+}
+
+.article-body a img.link-favicon {
+	display: block;
+	width: 16px;
+	height: 16px;
+	max-width: 16px;
+	min-width: 16px;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	border-radius: 2px;
+	box-shadow: 0 0 0 1px color-mix(in srgb, var(--foreground) 16%, transparent);
+	background-color: transparent;
+	transform: none;
+	object-fit: contain;
+	flex: none;
+}
+
+.article-body a .link-favicon-lead > :is(code, strong, em, span) {
+	margin-left: 0;
+}
