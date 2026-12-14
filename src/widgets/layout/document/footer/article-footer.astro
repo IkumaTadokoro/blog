@@ -1,0 +1,104 @@
+---
+import Copyright from "./copyright.astro";
+
+const iconLink =
+  "inline-flex h-11 w-11 items-center justify-center rounded-md hover:opacity-75 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2";
+---
+
+<footer class="bg-background">
+  <div
+    class="flex flex-wrap items-center justify-between gap-x-4 gap-y-3 px-4 pt-8"
+  >
+    <Copyright />
+    <nav
+      aria-label="サイト"
+      class="ml-auto flex flex-wrap items-center justify-end"
+    >
+      <div class="flex items-center border-r border-hairline pr-1">
+        <a
+          href="https://github.com/IkumaTadokoro"
+          target="_blank"
+          rel="noopener noreferrer"
+          class={`${iconLink} text-foreground/80`}
+          aria-label="GitHub"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"
+            ><path
+              fill="currentColor"
+              d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5c.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34c-.46-1.16-1.11-1.47-1.11-1.47c-.91-.62.07-.6.07-.6c1 .07 1.53 1.03 1.53 1.03c.87 1.52 2.34 1.07 2.91.83c.09-.65.35-1.09.63-1.34c-2.22-.25-4.55-1.11-4.55-4.92c0-1.11.38-2 1.03-2.71c-.1-.25-.45-1.29.1-2.64c0 0 .84-.27 2.75 1.02c.79-.22 1.65-.33 2.5-.33s1.71.11 2.5.33c1.91-1.29 2.75-1.02 2.75-1.02c.55 1.35.2 2.39.1 2.64c.65.71 1.03 1.6 1.03 2.71c0 3.82-2.34 4.66-4.57 4.91c.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2"
+            ></path></svg
+          >
+        </a>
+        <a
+          href="https://x.com/ikumatdkr"
+          target="_blank"
+          rel="noopener noreferrer"
+          class={`${iconLink} text-foreground/80`}
+          aria-label="X"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"
+            ><path
+              fill="currentColor"
+              d="M17.751 3h3.067l-6.7 7.625L22 21h-6.172l-4.833-6.293L5.464 21h-3.07l7.167-8.155L2 3h6.328l4.37 5.752zm-1.076 16.172h1.7L7.404 4.732H5.58z"
+            ></path></svg
+          >
+        </a>
+      </div>
+      <a href="/blog" class={`${iconLink} text-foreground`} aria-label="ブログ">
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"
+          ><g
+            fill="none"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            ><path
+              d="M15 18h-5m8-4h-8m-6 8h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2"
+            ></path><rect width="8" height="4" x="10" y="6" rx="1"></rect></g
+          ></svg
+        >
+      </a>
+      <a href="/talk" class={`${iconLink} text-foreground`} aria-label="トーク">
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"
+          ><path
+            fill="none"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M2 3h20m-1 0v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3m4 18l5-5l5 5"></path></svg
+        >
+      </a>
+      <a href="/rss.xml" class={`${iconLink} text-foreground`} aria-label="RSS">
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"
+          ><path
+            fill="currentColor"
+            d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2m2.5 12A1.5 1.5 0 0 0 6 16.5A1.5 1.5 0 0 0 7.5 18A1.5 1.5 0 0 0 9 16.5A1.5 1.5 0 0 0 7.5 15M6 10v2a6 6 0 0 1 6 6h2a8 8 0 0 0-8-8m0-4v2a10 10 0 0 1 10 10h2A12 12 0 0 0 6 6"
+          ></path></svg
+        >
+      </a>
+    </nav>
+  </div>
+  <div class="mt-6 flex justify-center px-4 pb-6">
+    <a
+      href="/blog"
+      class="inline-flex min-h-11 items-center justify-center gap-2 rounded-md px-3 text-sm text-muted hover:opacity-75 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+    >
+      <svg
+        width="20"
+        height="20"
+        viewBox="0 0 24 24"
+        aria-hidden="true"
+        xmlns="http://www.w3.org/2000/svg"
+        ><path
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          d="m12 19l-7-7l7-7m7 7H5"></path></svg
+      >
+      <span>戻る</span>
+    </a>
+  </div>
+</footer>
