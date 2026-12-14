@@ -21,10 +21,10 @@
 }
 
 html[data-theme="dark"] .prose {
-  --fg-light: #888;
-  --fg: #bbb;
-  --fg-deep: #ddd;
-  --fg-deeper: #fff;
+  --fg-light: #aba89f;
+  --fg: #e6e4df;
+  --fg-deep: #e6e4df;
+  --fg-deeper: #f7f4ee;
 }
 .prose [class~="lead"] {
   color: #4b5563;
@@ -871,7 +871,7 @@ h6:focus .header-anchor {
 }
 
 html[data-theme="dark"] .article-body time {
-  color: hsl(0 0% 62%);
+  color: var(--muted);
 }
 
 html[data-theme="dark"] .article-body :not(pre) > code {
@@ -880,19 +880,19 @@ html[data-theme="dark"] .article-body :not(pre) > code {
 }
 
 html[data-theme="dark"] .article-body pre {
-  background: #1f1f1f;
-  color: #e8e6e3;
-  border-color: #3a3a3a;
+  background: #3a3f3c;
+  color: #e8e6e1;
+  border-color: #5c635e;
 }
 
 html[data-theme="dark"] .article-body .expressive-code pre {
-  background: var(--ec-codeBg, #1f1f1f);
-  border-color: var(--ec-brdCol, #3a3a3a);
+  background: var(--ec-codeBg, #3a3f3c);
+  border-color: var(--ec-brdCol, #5c635e);
   color: unset;
 }
 
 html[data-theme="dark"] .article-body blockquote {
-  color: #b5b5b5;
+  color: #c8c5bd;
   border-left-color: var(--foreground);
   background: transparent;
 }
