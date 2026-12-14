@@ -11,7 +11,6 @@ import { SITE } from "./src/shared/config/site";
 import simpleScope from "vite-plugin-simple-scope";
 // import mdx from "@astrojs/mdx"; // MDXサポートを削除
 import tailwindcss from "@tailwindcss/vite";
-import og from "astro-og";
 
 // https://astro.build/config
 export default defineConfig({
@@ -21,7 +20,6 @@ export default defineConfig({
     icon(),
     expressiveCodePlugin,
     // mdx(), // MDXサポートを削除
-    og(),
   ],
   markdown: {
     processor: unified({ remarkPlugins, rehypePlugins }),
