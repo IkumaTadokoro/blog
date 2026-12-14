@@ -4,9 +4,9 @@ import { getContainerRenderer } from '@astrojs/mdx';
 import type { RSSFeedItem } from '@astrojs/rss';
 import rss from '@astrojs/rss';
 import { experimental_AstroContainer } from 'astro/container';
-import sanitizeHtml from 'sanitize-html';
 import type { BlogEntry } from '../../../entities/blog/model/schema';
 import { SITE } from '../../../shared/config/site';
+import { sanitizeRssHtml } from './sanitize-rss-html';
 
 export const buildRssFeed = async (blogCollections: Array<BlogEntry>, siteURL: URL) => {
 	const items = await Promise.all(
@@ -29,9 +29,7 @@ export const buildRssItem = async (blogCollections: BlogEntry): Promise<RssItem>
 		renderers: await loadRenderers([getContainerRenderer()]),
 	});
 	const content = await container.renderToString((await render(blogCollections)).Content);
-	const sanitizedContent = sanitizeHtml(content, {
-		allowedTags: [...sanitizeHtml.defaults.allowedTags, 'img'],
-	});
+	const sanitizedContent = sanitizeRssHtml(content);
 	const rawText = sanitizedContent.replace(/<\/?[^>]+(>|$)/g, '');
 	const plainText = rawText.replace(/\s+/g, '').trim();
 	const summary = plainText.slice(0, 100);

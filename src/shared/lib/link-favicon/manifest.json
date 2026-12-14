@@ -1,0 +1,1335 @@
+{
+	"version": 1,
+	"entries": {
+		"http://d.hatena.ne.jp": {
+			"ok": true,
+			"href": "/link-favicons/5fa0a2326b73770c.png",
+			"source": "https://live.blog-tags.st-hatena.com//_next/static/images/favicon-192-05f2ab3910776ea8e1aea414fc5257e4.png",
+			"bytes": 699,
+			"fetchedAt": "2026-12-14T13:06:30.148Z"
+		},
+		"http://example.com": {
+			"ok": false,
+			"reason": "invalid-image",
+			"fetchedAt": "2026-12-14T13:11:08.445Z"
+		},
+		"http://kmaebashi.com": {
+			"ok": false,
+			"reason": "invalid-image",
+			"fetchedAt": "2026-12-14T13:11:04.460Z"
+		},
+		"http://oss-gate.github.io": {
+			"ok": true,
+			"href": "/link-favicons/daccda663a1144fd.png",
+			"source": "https://oss-gate.github.io/images/favicon.ico",
+			"bytes": 2072,
+			"fetchedAt": "2026-12-14T13:11:05.210Z"
+		},
+		"http://semver.org": {
+			"ok": true,
+			"href": "/link-favicons/e4bbdac5a8d6cca4.png",
+			"source": "https://semver.org/assets/500x500(dark).jpg",
+			"bytes": 1389,
+			"fetchedAt": "2026-12-14T13:06:31.939Z"
+		},
+		"http://www.tohoho-web.com": {
+			"ok": true,
+			"href": "/link-favicons/f5c6fd9181c39340.png",
+			"source": "https://www.tohoho-web.com/apple-touch-icon.png",
+			"bytes": 1795,
+			"fetchedAt": "2026-12-14T13:06:25.053Z"
+		},
+		"http://www.tooyama.org": {
+			"ok": false,
+			"reason": "invalid-image",
+			"fetchedAt": "2026-12-14T13:11:03.955Z"
+		},
+		"http://zsh.sourceforge.net": {
+			"ok": true,
+			"href": "/link-favicons/c6539652b38d5786.png",
+			"source": "http://zsh.sourceforge.net/favicon.ico",
+			"bytes": 1005,
+			"fetchedAt": "2026-12-14T13:11:03.958Z"
+		},
+		"https://262.ecma-international.org": {
+			"ok": true,
+			"href": "/link-favicons/d9a5461631e36332.png",
+			"source": "https://262.ecma-international.org/img/favicon.ico",
+			"bytes": 618,
+			"fetchedAt": "2026-12-14T13:11:08.779Z"
+		},
+		"https://5-0-0-beta.docs.astro.build": {
+			"ok": false,
+			"reason": "network",
+			"fetchedAt": "2026-12-14T13:11:05.957Z"
+		},
+		"https://7premium.jp": {
+			"ok": true,
+			"href": "/link-favicons/5173079b6f028044.png",
+			"source": "https://7premium.jp/favicon.ico",
+			"bytes": 1080,
+			"fetchedAt": "2026-12-14T13:11:04.597Z"
+		},
+		"https://adventar.org": {
+			"ok": true,
+			"href": "/link-favicons/d445ca881f5b8153.png",
+			"source": "https://adventar.org/favicon.ico",
+			"bytes": 214,
+			"fetchedAt": "2026-12-14T13:11:04.451Z"
+		},
+		"https://api.rubyonrails.org": {
+			"ok": true,
+			"href": "/link-favicons/c892720b793153e5.png",
+			"source": "https://api.rubyonrails.org/favicon.ico",
+			"bytes": 1085,
+			"fetchedAt": "2026-12-14T13:11:05.820Z"
+		},
+		"https://apple.stackexchange.com": {
+			"ok": false,
+			"reason": "invalid-image",
+			"fetchedAt": "2026-12-14T13:11:03.956Z"
+		},
+		"https://ark-ui.com": {
+			"ok": true,
+			"href": "/link-favicons/888d96699cb7a402.svg",
+			"source": "https://ark-ui.com/icon.svg?3e91f991fe6d39a3",
+			"bytes": 1274,
+			"fetchedAt": "2026-12-14T13:06:42.568Z"
+		},
+		"https://asnokaze.hatenablog.com": {
+			"ok": true,
+			"href": "/link-favicons/874bda13f5fcc9f1.png",
+			"source": "https://asnokaze.hatenablog.com/icon/favicon",
+			"bytes": 1190,
+			"fetchedAt": "2026-12-14T13:06:47.971Z"
+		},
+		"https://astro.build": {
+			"ok": true,
+			"href": "/link-favicons/c18e2a612a3043dd.svg",
+			"source": "https://astro.build/favicon.svg",
+			"bytes": 1234,
+			"fetchedAt": "2026-12-14T13:06:32.803Z"
+		},
+		"https://aws-cloud-tech.com": {
+			"ok": false,
+			"reason": "network",
+			"fetchedAt": "2026-12-14T13:11:04.978Z"
+		},
+		"https://blog.aquasec.com": {
+			"ok": true,
+			"href": "/link-favicons/af0984e6ea567faf.svg",
+			"source": "https://www.aquasec.com/wp-content/themes/aqua4/assets/img/favicon.svg",
+			"bytes": 931,
+			"fetchedAt": "2026-12-14T13:06:36.472Z"
+		},
+		"https://blog.cybozu.io": {
+			"ok": true,
+			"href": "/link-favicons/594a63a52c8e8407.png",
+			"source": "https://blog.cybozu.io/icon/favicon",
+			"bytes": 1600,
+			"fetchedAt": "2026-12-14T13:06:43.295Z"
+		},
+		"https://blog.hatena.ne.jp": {
+			"ok": true,
+			"href": "/link-favicons/49a7b5583752c07c.svg",
+			"source": "https://accounts.hatena.ne.jp/favicon.svg",
+			"bytes": 831,
+			"fetchedAt": "2026-12-14T13:06:28.299Z"
+		},
+		"https://blog.heroku.com": {
+			"ok": true,
+			"href": "/link-favicons/69a463e8450e4a8f.png",
+			"source": "https://www.heroku.com/wp-content/uploads/2025/01/apple-touch-icon-180x180-1.png?w=32",
+			"bytes": 1063,
+			"fetchedAt": "2026-12-14T13:06:36.189Z"
+		},
+		"https://blog.janestreet.com": {
+			"ok": true,
+			"href": "/link-favicons/88338e2d8d08f5ea.png",
+			"source": "https://blog.janestreet.com/static/img/lambda_logo.ico",
+			"bytes": 1230,
+			"fetchedAt": "2026-12-14T13:11:07.515Z"
+		},
+		"https://blog.jnito.com": {
+			"ok": true,
+			"href": "/link-favicons/b3405a02f3f49761.png",
+			"source": "https://blog.jnito.com/icon/favicon",
+			"bytes": 3179,
+			"fetchedAt": "2026-12-14T13:06:25.988Z"
+		},
+		"https://blog.mothule.com": {
+			"ok": true,
+			"href": "/link-favicons/c8c92ec56857b319.png",
+			"source": "https://blog.mothule.com/assets/images/apple-touch-icon.png",
+			"bytes": 1632,
+			"fetchedAt": "2026-12-14T13:06:27.063Z"
+		},
+		"https://blog.recruit.co.jp": {
+			"ok": true,
+			"href": "/link-favicons/62b89770f960f57d.png",
+			"source": "https://techblog.recruit.co.jp/favicon.ico",
+			"bytes": 715,
+			"fetchedAt": "2026-12-14T13:11:07.239Z"
+		},
+		"https://blog.shibayu36.org": {
+			"ok": true,
+			"href": "/link-favicons/9ebcaa70565afe3f.png",
+			"source": "https://blog.shibayu36.org/icon/favicon",
+			"bytes": 2006,
+			"fetchedAt": "2026-12-14T13:06:43.454Z"
+		},
+		"https://blog.travis-ci.com": {
+			"ok": true,
+			"href": "/link-favicons/f35dc461196c0cac.png",
+			"source": "https://www.travis-ci.com/wp-content/uploads/2025/05/cropped-Favicon-32x32.png",
+			"bytes": 1377,
+			"fetchedAt": "2026-12-14T13:06:36.587Z"
+		},
+		"https://book.gakugei-pub.co.jp": {
+			"ok": true,
+			"href": "/link-favicons/adf0129861289a67.png",
+			"source": "https://book.gakugei-pub.co.jp/wp/wp-content/uploads/cropped-Zc1x1CZm_400x400-32x32.jpg",
+			"bytes": 1844,
+			"fetchedAt": "2026-12-14T13:06:48.686Z"
+		},
+		"https://book.productionreadygraphql.com": {
+			"ok": true,
+			"href": "/link-favicons/b1c0a413e067c797.png",
+			"source": "https://book.productionreadygraphql.com/favicon.ico",
+			"bytes": 1517,
+			"fetchedAt": "2026-12-14T13:06:45.071Z"
+		},
+		"https://bootcamp.fjord.jp": {
+			"ok": true,
+			"href": "/link-favicons/ed644b5265ca7e38.png",
+			"source": "https://bootcamp.fjord.jp/favicon-32x32.png",
+			"bytes": 2419,
+			"fetchedAt": "2026-12-14T13:06:23.901Z"
+		},
+		"https://booth.pm": {
+			"ok": true,
+			"href": "/link-favicons/16c2f0ddeef2e3c8.png",
+			"source": "https://booth.pm/favicon.ico",
+			"bytes": 372,
+			"fetchedAt": "2026-12-14T13:11:06.705Z"
+		},
+		"https://breejs.github.io": {
+			"ok": false,
+			"reason": "invalid-image",
+			"fetchedAt": "2026-12-14T13:11:07.191Z"
+		},
+		"https://bundler.io": {
+			"ok": true,
+			"href": "/link-favicons/6ad7ede35d985ad9.png",
+			"source": "https://bundler.io/images/favicon-32x32.png",
+			"bytes": 1359,
+			"fetchedAt": "2026-12-14T13:06:49.668Z"
+		},
+		"https://cards-dev.twitter.com": {
+			"ok": true,
+			"href": "/link-favicons/f8c5931ce830b7a9.png",
+			"source": "https://cards-dev.twitter.com/favicon.ico",
+			"bytes": 471,
+			"fetchedAt": "2026-12-14T13:06:34.930Z"
+		},
+		"https://cdn-ak.f.st-hatena.com": {
+			"ok": true,
+			"href": "/link-favicons/d2f4501733ab6b47.png",
+			"source": "https://cdn-ak.f.st-hatena.com/favicon.ico",
+			"bytes": 149,
+			"fetchedAt": "2026-12-14T13:11:03.951Z"
+		},
+		"https://chrome.google.com": {
+			"ok": true,
+			"href": "/link-favicons/6be5c12f8444bd3f.png",
+			"source": "https://www.google.com/chrome/static/images/favicons/favicon-32x32.png",
+			"bytes": 1928,
+			"fetchedAt": "2026-12-14T13:06:46.104Z"
+		},
+		"https://cleanshot.com": {
+			"ok": true,
+			"href": "/link-favicons/a322c841492493da.png",
+			"source": "https://cleanshot.com/favicon@2x.png",
+			"bytes": 1668,
+			"fetchedAt": "2026-12-14T13:06:30.598Z"
+		},
+		"https://cliffy.io": {
+			"ok": true,
+			"href": "/link-favicons/2d0a2cd89b3196e3.png",
+			"source": "https://cliffy.io/favicon.ico",
+			"bytes": 899,
+			"fetchedAt": "2026-12-14T13:11:06.164Z"
+		},
+		"https://codepen.io": {
+			"ok": false,
+			"reason": "invalid-image",
+			"fetchedAt": "2026-12-14T13:11:05.970Z"
+		},
+		"https://codezine.jp": {
+			"ok": true,
+			"href": "/link-favicons/b5e8adeea9572a73.png",
+			"source": "https://codezine.jp/favicon.ico",
+			"bytes": 664,
+			"fetchedAt": "2026-12-14T13:11:04.459Z"
+		},
+		"https://datatracker.ietf.org": {
+			"ok": true,
+			"href": "/link-favicons/e39597e7d212b24a.png",
+			"source": "https://static.ietf.org/dt/12.85.1/ietf/images/ietf-logo-nor-32.png",
+			"bytes": 911,
+			"fetchedAt": "2026-12-14T13:06:35.301Z"
+		},
+		"https://deno.land": {
+			"ok": true,
+			"href": "/link-favicons/254fa58d8c8fb6c1.svg",
+			"source": "https://deno.com/logo.svg?__frsh_c=e02cb38d6f595b32f5df5737370c38527866d9ea",
+			"bytes": 3861,
+			"fetchedAt": "2026-12-14T13:06:34.478Z"
+		},
+		"https://dev.to": {
+			"ok": true,
+			"href": "/link-favicons/9026519b934c1189.png",
+			"source": "https://media2.dev.to/dynamic/image/width=32,height=,fit=scale-down,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2F8j7kvp660rqzt99zui8e.png",
+			"bytes": 1028,
+			"fetchedAt": "2026-12-14T13:06:45.475Z"
+		},
+		"https://developer.hatenastaff.com": {
+			"ok": true,
+			"href": "/link-favicons/d592bfba2c17a8a1.png",
+			"source": "https://developer.hatenastaff.com/icon/favicon",
+			"bytes": 445,
+			"fetchedAt": "2026-12-14T13:06:43.049Z"
+		},
+		"https://developer.mozilla.org": {
+			"ok": true,
+			"href": "/link-favicons/0d9f696e1452182a.png",
+			"source": "https://developer.mozilla.org/favicon.ico",
+			"bytes": 1037,
+			"fetchedAt": "2026-12-14T13:06:33.307Z"
+		},
+		"https://developer.spotify.com": {
+			"ok": true,
+			"href": "/link-favicons/f78618b7d2a43572.png",
+			"source": "https://developer-assets.spotifycdn.com/images/favicon.ico",
+			"bytes": 457,
+			"fetchedAt": "2026-12-14T13:11:04.800Z"
+		},
+		"https://developer.todoist.com": {
+			"ok": true,
+			"href": "/link-favicons/04550c93512fc951.png",
+			"source": "https://app.todoist.com/favicon.ico",
+			"bytes": 834,
+			"fetchedAt": "2026-12-14T13:11:04.514Z"
+		},
+		"https://developer.twitter.com": {
+			"ok": true,
+			"href": "/link-favicons/f8c5931ce830b7a9.png",
+			"source": "https://abs.twimg.com/favicons/twitter.3.ico",
+			"bytes": 471,
+			"fetchedAt": "2026-12-14T13:06:34.970Z"
+		},
+		"https://dews365.com": {
+			"ok": true,
+			"href": "/link-favicons/e6d448031579f8dc.png",
+			"source": "https://dews365.com/wp-content/uploads/2016/10/cropped-logo-3-32x32.png",
+			"bytes": 441,
+			"fetchedAt": "2026-12-14T13:06:29.932Z"
+		},
+		"https://dic.pixiv.net": {
+			"ok": true,
+			"href": "/link-favicons/ec09150fca47ea5f.png",
+			"source": "https://dic.pixiv.net/favicon.ico",
+			"bytes": 216,
+			"fetchedAt": "2026-12-14T13:11:07.404Z"
+		},
+		"https://direnv.net": {
+			"ok": false,
+			"reason": "invalid-image",
+			"fetchedAt": "2026-12-14T13:11:06.116Z"
+		},
+		"https://docs.astro.build": {
+			"ok": true,
+			"href": "/link-favicons/38a684f558316aa2.png",
+			"source": "https://docs.astro.build/favicon.ico",
+			"bytes": 695,
+			"fetchedAt": "2026-12-14T13:06:32.807Z"
+		},
+		"https://docs.github.com": {
+			"ok": true,
+			"href": "/link-favicons/f64790c2c5bafd51.png",
+			"source": "https://docs.github.com/assets/cb-345/images/site/favicon.png",
+			"bytes": 1807,
+			"fetchedAt": "2026-12-14T13:06:32.263Z"
+		},
+		"https://docs.pixe.la": {
+			"ok": true,
+			"href": "/link-favicons/90dd6d1fee91ec4f.png",
+			"source": "https://docs.pixe.la/icon/favicon",
+			"bytes": 2534,
+			"fetchedAt": "2026-12-14T13:06:28.657Z"
+		},
+		"https://docs.renovatebot.com": {
+			"ok": true,
+			"href": "/link-favicons/d5731dbbb73e3166.png",
+			"source": "https://docs.renovatebot.com/assets/images/logo.png",
+			"bytes": 2230,
+			"fetchedAt": "2026-12-14T13:06:42.588Z"
+		},
+		"https://docs.ruby-lang.org": {
+			"ok": true,
+			"href": "/link-favicons/1108e1704ae65e82.png",
+			"source": "https://docs.ruby-lang.org/favicon.ico",
+			"bytes": 2784,
+			"fetchedAt": "2026-12-14T13:11:03.957Z"
+		},
+		"https://dorshinar.me": {
+			"ok": true,
+			"href": "/link-favicons/e046dc107b5a494b.svg",
+			"source": "https://dorshinar.me/icon.svg?icon.d1ceb402.svg",
+			"bytes": 122,
+			"fetchedAt": "2026-12-14T13:06:45.748Z"
+		},
+		"https://dotpict.net": {
+			"ok": true,
+			"href": "/link-favicons/2c4e72552eda2c3e.png",
+			"source": "https://dotpict.net/favicon.png",
+			"bytes": 1559,
+			"fetchedAt": "2026-12-14T13:06:30.199Z"
+		},
+		"https://elm-radio.com": {
+			"ok": false,
+			"reason": "invalid-image",
+			"fetchedAt": "2026-12-14T13:11:07.633Z"
+		},
+		"https://employment.en-japan.com": {
+			"ok": true,
+			"href": "/link-favicons/1227c7362e60d3f6.png",
+			"source": "https://employment.en-japan.com/imageFile/pwa/icon_192_192.png",
+			"bytes": 1590,
+			"fetchedAt": "2026-12-14T13:06:26.518Z"
+		},
+		"https://en.wikipedia.org": {
+			"ok": true,
+			"href": "/link-favicons/8e703a61860d1ea8.png",
+			"source": "https://en.wikipedia.org/static/apple-touch/wikipedia.png",
+			"bytes": 667,
+			"fetchedAt": "2026-12-14T13:06:34.886Z"
+		},
+		"https://erika.florist": {
+			"ok": true,
+			"href": "/link-favicons/04e855e37ba1d32d.svg",
+			"source": "https://erika.florist/favicon.svg",
+			"bytes": 1230,
+			"fetchedAt": "2026-12-14T13:06:48.692Z"
+		},
+		"https://eslint.org": {
+			"ok": true,
+			"href": "/link-favicons/aa615d724c5531cc.svg",
+			"source": "https://eslint.org/icon.svg",
+			"bytes": 1105,
+			"fetchedAt": "2026-12-14T13:06:48.915Z"
+		},
+		"https://exercism.io": {
+			"ok": true,
+			"href": "/link-favicons/1fb1360de69d4236.png",
+			"source": "https://assets.exercism.org/meta/favicon-32x32.png",
+			"bytes": 891,
+			"fetchedAt": "2026-12-14T13:06:34.756Z"
+		},
+		"https://fsharpforfunandprofit.com": {
+			"ok": true,
+			"href": "/link-favicons/313e1a35027d3816.png",
+			"source": "https://fsharpforfunandprofit.com/favicon-32x32.png",
+			"bytes": 775,
+			"fetchedAt": "2026-12-14T13:06:45.317Z"
+		},
+		"https://gihyo.jp": {
+			"ok": true,
+			"href": "/link-favicons/dc1b57b6d182e88c.svg",
+			"source": "https://gihyo.jp/favicon.svg",
+			"bytes": 294,
+			"fetchedAt": "2026-12-14T13:06:34.260Z"
+		},
+		"https://ginza-rails.connpass.com": {
+			"ok": false,
+			"reason": "invalid-image",
+			"fetchedAt": "2026-12-14T13:11:05.537Z"
+		},
+		"https://gist.github.com": {
+			"ok": true,
+			"href": "/link-favicons/d237a10bdf89363a.svg",
+			"source": "https://github.githubassets.com/favicons/favicon.svg",
+			"bytes": 958,
+			"fetchedAt": "2026-12-14T13:06:29.660Z"
+		},
+		"https://github.blog": {
+			"ok": true,
+			"href": "/link-favicons/d237a10bdf89363a.svg",
+			"source": "https://blog.github.com/favicon.svg",
+			"bytes": 958,
+			"fetchedAt": "2026-12-14T13:06:36.558Z"
+		},
+		"https://github.com": {
+			"ok": true,
+			"href": "/link-favicons/d237a10bdf89363a.svg",
+			"source": "https://github.githubassets.com/favicons/favicon.svg",
+			"bytes": 958,
+			"fetchedAt": "2026-12-14T13:06:25.054Z"
+		},
+		"https://gitnation.com": {
+			"ok": true,
+			"href": "/link-favicons/c586ebe25bc94568.png",
+			"source": "https://gitnation.com/favicon.png",
+			"bytes": 1598,
+			"fetchedAt": "2026-12-14T13:06:45.970Z"
+		},
+		"https://go.dev": {
+			"ok": true,
+			"href": "/link-favicons/b48062671bfbb177.png",
+			"source": "https://go.dev/images/favicon-gopher.png",
+			"bytes": 1714,
+			"fetchedAt": "2026-12-14T13:06:36.861Z"
+		},
+		"https://gogh.gg": {
+			"ok": true,
+			"href": "/link-favicons/d66b2fc8095b6c2d.png",
+			"source": "https://storage.googleapis.com/production-os-assets/assets/f79509f7-f683-46ff-9ed8-7394bacc29dd",
+			"bytes": 1757,
+			"fetchedAt": "2026-12-14T13:06:42.570Z"
+		},
+		"https://graphql.github.io": {
+			"ok": false,
+			"reason": "invalid-image",
+			"fetchedAt": "2026-12-14T13:11:08.854Z"
+		},
+		"https://graphql.org": {
+			"ok": true,
+			"href": "/link-favicons/0bc44ce5eebad106.png",
+			"source": "https://graphql.org/favicon.ico",
+			"bytes": 884,
+			"fetchedAt": "2026-12-14T13:11:08.824Z"
+		},
+		"https://growrb.doorkeeper.jp": {
+			"ok": true,
+			"href": "/link-favicons/795c826265b7d2ba.png",
+			"source": "https://doorkeeper.jp/assets/favicon-2e40be8f198ee3cb97dccbfbb3959374981ae0164d4f349e1787ff5f4c336af8.ico",
+			"bytes": 533,
+			"fetchedAt": "2026-12-14T13:11:07.396Z"
+		},
+		"https://harukus.hatenablog.com": {
+			"ok": true,
+			"href": "/link-favicons/874bda13f5fcc9f1.png",
+			"source": "https://harukus.hatenablog.com/icon/favicon",
+			"bytes": 1190,
+			"fetchedAt": "2026-12-14T13:06:27.257Z"
+		},
+		"https://help.heroku.com": {
+			"ok": true,
+			"href": "/link-favicons/5c5c856e3c53b1c9.png",
+			"source": "https://www.herokucdn.com/favicons/android-icon.png",
+			"bytes": 1574,
+			"fetchedAt": "2026-12-14T13:06:36.198Z"
+		},
+		"https://hk-it.hatenablog.com": {
+			"ok": true,
+			"href": "/link-favicons/874bda13f5fcc9f1.png",
+			"source": "https://hk-it.hatenablog.com/icon/favicon",
+			"bytes": 1190,
+			"fetchedAt": "2026-12-14T13:06:47.877Z"
+		},
+		"https://hogesuke.hateblo.jp": {
+			"ok": true,
+			"href": "/link-favicons/99f88c8932d4ac02.png",
+			"source": "https://hogesuke.hateblo.jp/icon/favicon",
+			"bytes": 2852,
+			"fetchedAt": "2026-12-14T13:06:26.499Z"
+		},
+		"https://hub.docker.com": {
+			"ok": true,
+			"href": "/link-favicons/b191e0df284d4eb7.png",
+			"source": "data:image/x-icon;base64,AAABAAMAMDAAAAEAIACoJQAANgAAACAgAAABACAAqBAAAN4lAAAQEAAAAQAgAGgEAACGNgAAKAAAADAAAABgAAAAAQAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP///wD///8A9fv/e/T7/+v1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9Pv/6/X7/3v///8A////AP///wD0+//C9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///0+/+7////APX6/2j1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fr/aPX7/8n1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv/yfX7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv//+ft8f+bnqH/TlBR/yQlJf8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/zk6Ov9xc3X/v8TH//X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///goWH/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/zU2Nv/Q1dn/9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7//94e33/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8eHh7/1Nnd//X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv//7a6vf8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/ODk5//X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv//zEyMv8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/5OXmf/1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///wcbJ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/zw+Pv/1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///i46Q/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP/n7fH/9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///c3V3/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP/M0dX/9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///a21v/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP/Gy87/9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///a21v/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP/Gy87/9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///a21v/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP/Gy87/9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///a21v/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP/Gy87/9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///a21v/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP/Gy87/9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///a21v/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP/Gy87/9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///a21v/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/WVtc/6errv/T2Nz/9fv///X7///1+///b3Fz/xAQEP8QEBD/EBAQ/xAQEP/Gy87/9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///am1u/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/0RFRv/S19v/9fv///X7///1+///9fv///X7///1+///bnBy/xAQEP8QEBD/EBAQ/xAQEP/Gy87/9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///am1u/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/WVtc//X7///1+///9fv///X7///1+///9fv///X7///1+///bnBy/xAQEP8QEBD/EBAQ/xAQEP/Gy87/9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///a21v/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP85Ojr/7PL2//X7///1+///tru+/z9AQf8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/HR0d/2NmZ//f5Oj/9fv///X7///1+///9fv///X7///1+///b3Fz/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP/Hy8//9fv///X7//+ipqn/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8sLS3/2t/j//X7///1+///9fv///X7///1+///fH+B/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/01OT//1+///9fv//9PY3P8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/QkNE//X7///1+///9fv///X7///1+///rLCz/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/42Rk//1+///9fv//3N1d/8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/77Dxv/1+///9fv///X7///1+///6vD0/x8fH/8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/6isr//1+///9fv//zs9Pf8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8qKyv/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/4OGiP/1+///9fv///X7///1+///9fv//5KWmP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/7a6vf/1+///9fv//ykqKv8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP9tb3H/Hx8f/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/3BydP/1+///9fv///X7///1+///9fv///X7//9rbW//EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/7a6vf/1+///9fv//ygpKf8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP/Gy87/d3l7/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/25wcv/1+///9fv///X7///1+///9fv///X7///1+///fYCC/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/7a6vf/1+///9fv//ygpKf8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/3t+gP/1+///6O7y/zs9Pf8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/25wcv/1+///9fv///X7///1+///9fv///X7///1+///9fv//8/U2P9wcnT/MjMz/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/7e8v//1+///9fv//ygpKf8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP9KS0z/qa2w//X7///1+///9fv///X7//+ChYf/Nzg4/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/3BydP/1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7//j1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv/+PX7/8n1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv/yfX6/2j1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fr/aP///wD1+v+d9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1/P+Y////AP///wD///8A9/z/XPT6/9T1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9Pr/1Pf8/1z///8A////AMAAAAAAAwAAgAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAABAADAAAAAAAMAACgAAAAgAAAAQAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///8A9vr/b/X6/9z1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X6/9z2+v9v////APX6/2j1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+v9o9Pr/2PX7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///T6/9j1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///V2t7/d3l7/1FTVP9JSkv/SUpL/0lKS/9JSkv/SUpL/0lKS/9JSkv/SUpL/0lKS/9JSkv/SUpL/0lKS/9LTE3/eXx+/7q/wv/1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///k5eZ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/0tMTf/d4ub/9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv//6Ckp/8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/0xNTv/1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///ISEh/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/6aqrf/1+///9fv///X7///1+///9fv///X7///1+///9fv///X7//8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/W11e//X7///1+///9fv///X7///1+///9fv///X7///1+///9fv//xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8/QEH/9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/zw+Pv/1+///9fv///X7///1+///9fv///X7///1+///9fv///X7//8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/PD4+//X7///1+///9fv///X7///1+///9fv///X7///1+///9fv//xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP88Pj7/9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP9AQUL/SUpL/zIzM/8QEBD/EBAQ/zw+Pv/1+///9fv///X7///1+///9fv///X7///1+///9fv///X7//8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/zs9Pf+1ubz/9fv///X7///1+///m56h/xAQEP8QEBD/PD4+//X7///1+///9fv///X7///1+///9fv///X7///1+///9fv//xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP9KS0z/7PL2//X7///b4OT/j5OV/4KFh/9VV1j/EBAQ/xAQEP8lJib/goWH/4KFh/+orK//5+3x//X7///1+///9fv///X7///1+///EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/Kisr/+ft8f/1+///fH+B/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8ZGRn/v8TH//X7///1+///9fv///X7//8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP+Hioz/9fv//6Kmqf8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8kJSX/9fv///X7///1+///9fv//yAgIP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/7i9wP/1+///R0hJ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xsbG/8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP/1+///9fv///X7///1+///nJ+i/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/ys/T//X7//8jIyP/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/a21v/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ//X7///1+///9fv///X7///1+///kZWX/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP/L0NT/9fv//yEhIf8QEBD/EBAQ/xAQEP8QEBD/EBAQ/5GVl//d4ub/IyMj/xAQEP8QEBD/EBAQ/xAQEP8QEBD/9fv///X7///1+///9fv///X7///1+///2N3h/3h7ff9RU1T/SUpL/0lKS/9JSkv/SUpL/0lKS/9JSkv/SUpL/9bb3//1+///VlhZ/0lKS/9JSkv/SUpL/1lbXP+ssLP/9fv///X7///f5en/dXd5/0tMTf9JSkv/SUpL/0lKS//1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7//j1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+//49Pr/2PX7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///T6/9j1+v9o9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fr/aP///wD2+v9v9fr/3PX7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fr/3Pb6/2////8AgAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAEoAAAAEAAAACAAAAABACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA9fr/mfX7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fz/k/X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7//+JjI7/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/bG5w//X7///1+///9fv///X7///1+///EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP+9wsX/9fv///X7///1+///9fv//xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/m56h//X7///1+///9fv///X7//8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/5mcn//1+///9fv///X7///1+///EBAQ/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/2JkZf+rr7L/mp2g/xAQEP+anaD/9fv///X7///1+///9fv//xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ/3Fzdf++w8b/SUpL/z0+P/8QEBD/MjMz/1FTVP+xtbj/9fv///X7//8QEBD/EBAQ/xAQEP8QEBD/EBAQ/xAQEP/KztL/MDEx/xAQEP8QEBD/EBAQ/xAQEP8QEBD/EBAQ//X7///1+///iIuN/xAQEP8QEBD/EBAQ/xAQEP8QEBD/4Obq/xgYGP8QEBD/EBAQ/3t+gP8QEBD/EBAQ/xAQEP/1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///0+//w9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///0+//w9fr/avT7/+z1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///1+///9fv///X7///0+//s9fr/aAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+			"bytes": 508,
+			"fetchedAt": "2026-12-14T13:11:04.853Z"
+		},
+		"https://huemint.com": {
+			"ok": true,
+			"href": "/link-favicons/f037b96ecb63f29f.png",
+			"source": "https://huemint.com/assets/img/logo-32.png",
+			"bytes": 169,
+			"fetchedAt": "2026-12-14T13:06:30.374Z"
+		},
+		"https://iconscout.com": {
+			"ok": true,
+			"href": "/link-favicons/57fe761acc416b72.png",
+			"source": "https://iconscout.com/favicon.ico",
+			"bytes": 496,
+			"fetchedAt": "2026-12-14T13:11:04.619Z"
+		},
+		"https://ifttt.com": {
+			"ok": true,
+			"href": "/link-favicons/59a123407d2059de.svg",
+			"source": "https://web-assets.ifttt.com/builds/assets/favicon-ifttt-ai-C0GYCdIS.svg",
+			"bytes": 1633,
+			"fetchedAt": "2026-12-14T13:06:29.174Z"
+		},
+		"https://ikmbear.hatenablog.com": {
+			"ok": true,
+			"href": "/link-favicons/93fcf2e7eb495e86.png",
+			"source": "https://ikmbear.hatenablog.com/icon/favicon",
+			"bytes": 3156,
+			"fetchedAt": "2026-12-14T13:06:25.052Z"
+		},
+		"https://ikuma-t-work.vercel.app": {
+			"ok": false,
+			"reason": "invalid-image",
+			"fetchedAt": "2026-12-14T13:11:08.213Z"
+		},
+		"https://ikuma-t.work": {
+			"ok": false,
+			"reason": "network",
+			"fetchedAt": "2026-12-14T13:11:04.693Z"
+		},
+		"https://ja.react.dev": {
+			"ok": true,
+			"href": "/link-favicons/e197b7c8d1663bfb.png",
+			"source": "https://ja.react.dev/favicon-32x32.png",
+			"bytes": 1018,
+			"fetchedAt": "2026-12-14T13:06:49.035Z"
+		},
+		"https://ja.vite.dev": {
+			"ok": true,
+			"href": "/link-favicons/1e6f251dc657880b.svg",
+			"source": "https://ja.vite.dev/logo-without-border.svg",
+			"bytes": 11428,
+			"fetchedAt": "2026-12-14T13:06:46.194Z"
+		},
+		"https://ja.wikipedia.org": {
+			"ok": true,
+			"href": "/link-favicons/8e703a61860d1ea8.png",
+			"source": "https://ja.wikipedia.org/static/apple-touch/wikipedia.png",
+			"bytes": 667,
+			"fetchedAt": "2026-12-14T13:06:29.659Z"
+		},
+		"https://javascript.plainenglish.io": {
+			"ok": true,
+			"href": "/link-favicons/c55f672412123253.png",
+			"source": "https://miro.medium.com/v2/5d8de952517e8160e40ef9841c781cdc14a5db313057fa3c3de41c6f5b494b19",
+			"bytes": 849,
+			"fetchedAt": "2026-12-14T13:06:43.207Z"
+		},
+		"https://jestjs.io": {
+			"ok": true,
+			"href": "/link-favicons/9ba9a899f6115b26.png",
+			"source": "https://jestjs.io/img/jest.png",
+			"bytes": 1864,
+			"fetchedAt": "2026-12-14T13:06:29.428Z"
+		},
+		"https://jsconf.jp": {
+			"ok": false,
+			"reason": "invalid-image",
+			"fetchedAt": "2026-12-14T13:11:07.260Z"
+		},
+		"https://k-koh.hatenablog.com": {
+			"ok": true,
+			"href": "/link-favicons/138623f89938bb3f.png",
+			"source": "https://k-koh.hatenablog.com/icon/favicon",
+			"bytes": 2831,
+			"fetchedAt": "2026-12-14T13:06:46.831Z"
+		},
+		"https://k-ruby.connpass.com": {
+			"ok": false,
+			"reason": "invalid-image",
+			"fetchedAt": "2026-12-14T13:11:05.630Z"
+		},
+		"https://kaigionrails.org": {
+			"ok": true,
+			"href": "/link-favicons/fe838e3ab7f64eaa.svg",
+			"source": "https://kaigionrails.org/2026/images/favicon/favicon.svg",
+			"bytes": 3701,
+			"fetchedAt": "2026-12-14T13:06:44.207Z"
+		},
+		"https://kei178.me": {
+			"ok": true,
+			"href": "/link-favicons/6a958a14ec15f82b.png",
+			"source": "https://m.rudicasino140.com/wp-content/uploads/2026/04/cropped-ryan260400247-1775854947158-32x32.webp",
+			"bytes": 3457,
+			"fetchedAt": "2026-12-14T13:06:26.876Z"
+		},
+		"https://kentcdodds.com": {
+			"ok": true,
+			"href": "/link-favicons/1f534143ddf21003.png",
+			"source": "https://kentcdodds.com/favicons/favicon-32x32.png",
+			"bytes": 2346,
+			"fetchedAt": "2026-12-14T13:06:45.165Z"
+		},
+		"https://koic.hatenablog.com": {
+			"ok": true,
+			"href": "/link-favicons/5b43f31aa748d6f7.png",
+			"source": "https://koic.hatenablog.com/icon/favicon",
+			"bytes": 3226,
+			"fetchedAt": "2026-12-14T13:06:27.951Z"
+		},
+		"https://kuzefuku.com": {
+			"ok": false,
+			"reason": "timeout",
+			"fetchedAt": "2026-12-14T13:11:09.021Z"
+		},
+		"https://loosedrawing.com": {
+			"ok": true,
+			"href": "/link-favicons/eb650703a2652ec9.png",
+			"source": "https://loosedrawing.com/assets/static/base/images/favicon/favicon-32x32.png",
+			"bytes": 1154,
+			"fetchedAt": "2026-12-14T13:06:30.526Z"
+		},
+		"https://lopan.jp": {
+			"ok": true,
+			"href": "/link-favicons/d2cb9ce767535a75.png",
+			"source": "https://lopan.jp/favicon.ico",
+			"bytes": 1451,
+			"fetchedAt": "2026-12-14T13:11:05.983Z"
+		},
+		"https://mangasozai.com": {
+			"ok": true,
+			"href": "/link-favicons/3a7287721031c391.png",
+			"source": "https://mangasozai.com/favicon-32x32.png",
+			"bytes": 1982,
+			"fetchedAt": "2026-12-14T13:06:30.459Z"
+		},
+		"https://marketplace.visualstudio.com": {
+			"ok": true,
+			"href": "/link-favicons/c81f824cf59d78a0.png",
+			"source": "https://marketplace.visualstudio.com/favicon.ico",
+			"bytes": 180,
+			"fetchedAt": "2026-12-14T13:11:06.359Z"
+		},
+		"https://mashoo1101.hatenablog.com": {
+			"ok": true,
+			"href": "/link-favicons/874bda13f5fcc9f1.png",
+			"source": "https://mashoo1101.hatenablog.com/icon/favicon",
+			"bytes": 1190,
+			"fetchedAt": "2026-12-14T13:06:27.850Z"
+		},
+		"https://medium.com": {
+			"ok": true,
+			"href": "/link-favicons/c55f672412123253.png",
+			"source": "https://miro.medium.com/v2/5d8de952517e8160e40ef9841c781cdc14a5db313057fa3c3de41c6f5b494b19",
+			"bytes": 849,
+			"fetchedAt": "2026-12-14T13:06:26.361Z"
+		},
+		"https://moboudra.com": {
+			"ok": true,
+			"href": "/link-favicons/a60e431f54ce189d.png",
+			"source": "https://moboudra.com/favico.png",
+			"bytes": 2063,
+			"fetchedAt": "2026-12-14T13:06:45.464Z"
+		},
+		"https://monodraw.helftone.com": {
+			"ok": true,
+			"href": "/link-favicons/9868bd43acdc880e.png",
+			"source": "https://monodraw.helftone.com/static/images/favicons/favicon-32x32.png",
+			"bytes": 1305,
+			"fetchedAt": "2026-12-14T13:06:44.672Z"
+		},
+		"https://morizyun.github.io": {
+			"ok": true,
+			"href": "/link-favicons/534608be36168440.png",
+			"source": "https://morizyun.github.io/icon/favicon-32x32.png",
+			"bytes": 780,
+			"fetchedAt": "2026-12-14T13:06:26.771Z"
+		},
+		"https://nihonbashi-js.connpass.com": {
+			"ok": false,
+			"reason": "invalid-image",
+			"fetchedAt": "2026-12-14T13:11:08.103Z"
+		},
+		"https://nodejs.connpass.com": {
+			"ok": false,
+			"reason": "invalid-image",
+			"fetchedAt": "2026-12-14T13:11:07.326Z"
+		},
+		"https://nodejs.org": {
+			"ok": true,
+			"href": "/link-favicons/bcffdc1c5458bcef.png",
+			"source": "https://nodejs.org/static/images/favicons/favicon.png",
+			"bytes": 1027,
+			"fetchedAt": "2026-12-14T13:06:29.392Z"
+		},
+		"https://obsproject.com": {
+			"ok": true,
+			"href": "/link-favicons/6fa4ab231d0eb5e0.png",
+			"source": "https://obsproject.com/favicon-32x32.png",
+			"bytes": 2486,
+			"fetchedAt": "2026-12-14T13:11:06.604Z"
+		},
+		"https://opencollective.com": {
+			"ok": true,
+			"href": "/link-favicons/bf330e1cac3fcb8c.png",
+			"source": "https://opencollective.com/static/images/favicon.ico.png",
+			"bytes": 1633,
+			"fetchedAt": "2026-12-14T13:06:48.722Z"
+		},
+		"https://oss-gate.doorkeeper.jp": {
+			"ok": true,
+			"href": "/link-favicons/795c826265b7d2ba.png",
+			"source": "https://doorkeeper.jp/assets/favicon-2e40be8f198ee3cb97dccbfbb3959374981ae0164d4f349e1787ff5f4c336af8.ico",
+			"bytes": 533,
+			"fetchedAt": "2026-12-14T13:11:05.209Z"
+		},
+		"https://pablostanley.gumroad.com": {
+			"ok": true,
+			"href": "/link-favicons/ab99249401e87915.png",
+			"source": "https://public-files.gumroad.com/l8v9qevsaqbjn54phbdvxfe12ccz",
+			"bytes": 2211,
+			"fetchedAt": "2026-12-14T13:06:30.398Z"
+		},
+		"https://pixe.la": {
+			"ok": true,
+			"href": "/link-favicons/5242b173a586fbe3.png",
+			"source": "https://pixe.la/assets/images/other_images/pixela_black_icon.png",
+			"bytes": 1061,
+			"fetchedAt": "2026-12-14T13:06:28.531Z"
+		},
+		"https://pleiades.io": {
+			"ok": true,
+			"href": "/link-favicons/62fafc0134e2ad93.png",
+			"source": "https://pleiades.io/favicon.ico",
+			"bytes": 1538,
+			"fetchedAt": "2026-12-14T13:11:04.024Z"
+		},
+		"https://plugins.jetbrains.com": {
+			"ok": true,
+			"href": "/link-favicons/f62e03f9e54af369.png",
+			"source": "https://resources.jetbrains.com/storage/ui/favicons/apple-touch-icon-57x57.png",
+			"bytes": 1804,
+			"fetchedAt": "2026-12-14T13:06:32.237Z"
+		},
+		"https://pragprog.com": {
+			"ok": true,
+			"href": "/link-favicons/eb6920c4353fe958.png",
+			"source": "https://pragprog.com/favicon.ico",
+			"bytes": 238,
+			"fetchedAt": "2026-12-14T13:11:05.828Z"
+		},
+		"https://prairie.cards": {
+			"ok": true,
+			"href": "/link-favicons/f09dcaa1a23bc2bb.png",
+			"source": "https://prairie.cards/cdn/shop/files/favicon_square.png?crop=center&height=32&v=1719366875&width=32",
+			"bytes": 1769,
+			"fetchedAt": "2026-12-14T13:06:44.266Z"
+		},
+		"https://qiita.com": {
+			"ok": true,
+			"href": "/link-favicons/56c0095992c2f0e7.png",
+			"source": "https://cdn.qiita.com/assets/favicons/public/production-c620d3e403342b1022967ba5e3db1aaa.ico",
+			"bytes": 2399,
+			"fetchedAt": "2026-12-14T13:06:23.905Z"
+		},
+		"https://reactjs.org": {
+			"ok": true,
+			"href": "/link-favicons/e197b7c8d1663bfb.png",
+			"source": "https://react.dev/favicon-32x32.png",
+			"bytes": 1018,
+			"fetchedAt": "2026-12-14T13:06:48.960Z"
+		},
+		"https://rubygems.org": {
+			"ok": true,
+			"href": "/link-favicons/bd11bf8dd157493e.png",
+			"source": "https://rubygems.org/apple-touch-icons/apple-touch-icon-57x57.png",
+			"bytes": 1501,
+			"fetchedAt": "2026-12-14T13:06:30.677Z"
+		},
+		"https://samuraism.com": {
+			"ok": true,
+			"href": "/link-favicons/e261dcd86f4c6ec9.png",
+			"source": "https://samuraism.com/wp-content/uploads/2017/08/cropped-Samuraism-logo-05-32x32.png",
+			"bytes": 802,
+			"fetchedAt": "2026-12-14T13:06:26.923Z"
+		},
+		"https://saruwakakun.com": {
+			"ok": true,
+			"href": "/link-favicons/e8a715944bd22223.png",
+			"source": "https://saruwakakun.com/favicon.png",
+			"bytes": 1289,
+			"fetchedAt": "2026-12-14T13:06:35.066Z"
+		},
+		"https://scrapbox.io": {
+			"ok": true,
+			"href": "/link-favicons/c62c5745f71ec781.png",
+			"source": "https://scrapbox.io/assets/img/favicon/apple-touch-icon.png",
+			"bytes": 1904,
+			"fetchedAt": "2026-12-14T13:06:27.635Z"
+		},
+		"https://shiki.matsu.io": {
+			"ok": true,
+			"href": "/link-favicons/8a80f473e29b5d38.svg",
+			"source": "https://shiki.matsu.io/logo.svg",
+			"bytes": 2096,
+			"fetchedAt": "2026-12-14T13:11:07.020Z"
+		},
+		"https://shop.mother-house.jp": {
+			"ok": true,
+			"href": "/link-favicons/ce1308d91f74783e.png",
+			"source": "https://www.motherhouse.co.jp/cdn/shop/files/favicon3.png?crop=center&height=48&v=1726621491&width=48",
+			"bytes": 1116,
+			"fetchedAt": "2026-12-14T13:06:46.400Z"
+		},
+		"https://slapdash.com": {
+			"ok": true,
+			"href": "/link-favicons/396e4e39a5e4ec32.png",
+			"source": "https://slapdash.com/favicon-32x32.4eF.png",
+			"bytes": 1169,
+			"fetchedAt": "2026-12-14T13:06:32.333Z"
+		},
+		"https://soonernotfaster.com": {
+			"ok": false,
+			"reason": "invalid-image",
+			"fetchedAt": "2026-12-14T13:11:07.863Z"
+		},
+		"https://speakerdeck.com": {
+			"ok": true,
+			"href": "/link-favicons/b92a3da4a442b932.png",
+			"source": "https://d1eu30co0ohy4w.cloudfront.net/assets/favicon-a9c8955435dbde5af937c1a1dc73c58bfbc50760d945d12aa12c902d4047ac10.png",
+			"bytes": 1086,
+			"fetchedAt": "2026-12-14T13:06:26.321Z"
+		},
+		"https://sporto.github.io": {
+			"ok": true,
+			"href": "/link-favicons/f349b9044ed38d3d.png",
+			"source": "https://sporto.github.io/favicon.png",
+			"bytes": 411,
+			"fetchedAt": "2026-12-14T13:06:45.342Z"
+		},
+		"https://stackblitz.com": {
+			"ok": true,
+			"href": "/link-favicons/e9b53ac1813a19c5.svg",
+			"source": "https://stackblitz.com/_astro/favicon.svg",
+			"bytes": 234,
+			"fetchedAt": "2026-12-14T13:06:34.912Z"
+		},
+		"https://stackoverflow.com": {
+			"ok": false,
+			"reason": "invalid-image",
+			"fetchedAt": "2026-12-14T13:11:04.013Z"
+		},
+		"https://stately.ai": {
+			"ok": true,
+			"href": "/link-favicons/f52586085be83f89.svg",
+			"source": "https://stately.ai/icon.svg?icon.106.vnl~oe34i.svg",
+			"bytes": 1646,
+			"fetchedAt": "2026-12-14T13:06:45.282Z"
+		},
+		"https://status.heroku.com": {
+			"ok": true,
+			"href": "/link-favicons/3f6132a907237f0a.png",
+			"source": "https://status.heroku.com/images/apple-touch-icon-120x120.png",
+			"bytes": 1831,
+			"fetchedAt": "2026-12-14T13:06:36.493Z"
+		},
+		"https://stockr.bldt.jp": {
+			"ok": true,
+			"href": "/link-favicons/97ecec4f692d97a5.png",
+			"source": "https://stockr.bldt.jp/favicon.png",
+			"bytes": 1049,
+			"fetchedAt": "2026-12-14T13:06:27.792Z"
+		},
+		"https://storybook.js.org": {
+			"ok": true,
+			"href": "/link-favicons/34db6453e453d39e.svg",
+			"source": "https://storybook.js.org/icon.svg",
+			"bytes": 1515,
+			"fetchedAt": "2026-12-14T13:06:46.183Z"
+		},
+		"https://support.google.com": {
+			"ok": true,
+			"href": "/link-favicons/9bd5f02a1f142507.png",
+			"source": "https://support.google.com/favicon.png",
+			"bytes": 964,
+			"fetchedAt": "2026-12-14T13:06:48.105Z"
+		},
+		"https://t.co": {
+			"ok": true,
+			"href": "/link-favicons/f8c5931ce830b7a9.png",
+			"source": "https://t.co/favicon.ico",
+			"bytes": 471,
+			"fetchedAt": "2026-12-14T13:06:28.318Z"
+		},
+		"https://tailwindcss.com": {
+			"ok": true,
+			"href": "/link-favicons/24525ee2fd632a13.png",
+			"source": "https://tailwindcss.com/favicons/favicon-32x32.png?v=4",
+			"bytes": 879,
+			"fetchedAt": "2026-12-14T13:06:34.561Z"
+		},
+		"https://tatsu-zine.com": {
+			"ok": true,
+			"href": "/link-favicons/999d9f7cf4b9a41e.png",
+			"source": "https://tatsu-zine.com/images/apple-touch-icon180.png",
+			"bytes": 1304,
+			"fetchedAt": "2026-12-14T13:06:32.500Z"
+		},
+		"https://tayori.info": {
+			"ok": true,
+			"href": "/link-favicons/640b2ac543a2c664.png",
+			"source": "https://hagiso.com/wp-content/uploads/2025/01/cropped-%E3%83%95%E3%82%A1%E3%83%93%E3%82%B3%E3%83%B3-02-1-32x32.jpg",
+			"bytes": 708,
+			"fetchedAt": "2026-12-14T13:06:46.372Z"
+		},
+		"https://techbookfest.org": {
+			"ok": true,
+			"href": "/link-favicons/2568699457d4e9da.png",
+			"source": "https://techbookfest.org/icon_2x.png",
+			"bytes": 1004,
+			"fetchedAt": "2026-12-14T13:06:47.807Z"
+		},
+		"https://techramenconf.net": {
+			"ok": false,
+			"reason": "invalid-image",
+			"fetchedAt": "2026-12-14T13:11:05.963Z"
+		},
+		"https://tex2e.github.io": {
+			"ok": false,
+			"reason": "invalid-image",
+			"fetchedAt": "2026-12-14T13:11:06.552Z"
+		},
+		"https://thehackernews.com": {
+			"ok": true,
+			"href": "/link-favicons/b5945982bdb6351e.png",
+			"source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQQyjwPYjJP0wddSEB8Dlpr3dlnQUs52-WmlrZfqJoBPeOvv2Zoqlq-FhEAz_Xeprj_mtrI1MGCW1JS840JUjVEK6VoNe6zCNNTw_7YmyvNmf3E5pprZ3zqP8lszq74Wt97SvbJo5yeuyep0U6-nGs0vdarg4_WUrc5r6L0ML0xE-BsPipJd2-1PMHTvO1/s32-e365/thn.jpg",
+			"bytes": 1686,
+			"fetchedAt": "2026-12-14T13:06:36.807Z"
+		},
+		"https://togetter.com": {
+			"ok": true,
+			"href": "/link-favicons/867f4a9c3e4d2281.png",
+			"source": "https://s.tgstc.com/static/web/img/tg/icon/android-icon-192x192.png",
+			"bytes": 1144,
+			"fetchedAt": "2026-12-14T13:06:26.270Z"
+		},
+		"https://tracpath.com": {
+			"ok": true,
+			"href": "/link-favicons/7e1f4628b8a9e5d3.png",
+			"source": "https://tracpath.com/favicon.ico",
+			"bytes": 388,
+			"fetchedAt": "2026-12-14T13:11:06.461Z"
+		},
+		"https://transno.com": {
+			"ok": false,
+			"reason": "invalid-image",
+			"fetchedAt": "2026-12-14T13:11:05.009Z"
+		},
+		"https://twitter.com": {
+			"ok": true,
+			"href": "/link-favicons/f8c5931ce830b7a9.png",
+			"source": "https://abs.twimg.com/favicons/twitter.3.ico",
+			"bytes": 471,
+			"fetchedAt": "2026-12-14T13:06:26.319Z"
+		},
+		"https://typescriptbook.jp": {
+			"ok": true,
+			"href": "/link-favicons/d4d27fec47f27520.svg",
+			"source": "https://typescriptbook.jp/img/logo.svg",
+			"bytes": 2358,
+			"fetchedAt": "2026-12-14T13:06:48.655Z"
+		},
+		"https://ui.shadcn.com": {
+			"ok": true,
+			"href": "/link-favicons/6ab6cc360e76d897.png",
+			"source": "https://ui.shadcn.com/favicon-16x16.png",
+			"bytes": 492,
+			"fetchedAt": "2026-12-14T13:06:49.829Z"
+		},
+		"https://unifiedjs.com": {
+			"ok": false,
+			"reason": "invalid-image",
+			"fetchedAt": "2026-12-14T13:11:08.408Z"
+		},
+		"https://varenya.hashnode.dev": {
+			"ok": true,
+			"href": "/link-favicons/bdbed35300834b0b.png",
+			"source": "https://varenya.hashnode.dev/favicon.ico",
+			"bytes": 512,
+			"fetchedAt": "2026-12-14T13:11:07.642Z"
+		},
+		"https://volta.net": {
+			"ok": true,
+			"href": "/link-favicons/0408d4be8a392881.svg",
+			"source": "https://volta.net/logo-dark.svg",
+			"bytes": 1593,
+			"fetchedAt": "2026-12-14T13:06:46.001Z"
+		},
+		"https://vscodejp.github.io": {
+			"ok": false,
+			"reason": "invalid-image",
+			"fetchedAt": "2026-12-14T13:11:08.764Z"
+		},
+		"https://vspacecode.github.io": {
+			"ok": true,
+			"href": "/link-favicons/6470837c2ed64dc9.png",
+			"source": "https://vspacecode.github.io/img/favicon.ico",
+			"bytes": 1892,
+			"fetchedAt": "2026-12-14T13:11:08.944Z"
+		},
+		"https://vuejs.org": {
+			"ok": true,
+			"href": "/link-favicons/ee2de618c5770b0f.svg",
+			"source": "https://vuejs.org/logo.svg",
+			"bytes": 315,
+			"fetchedAt": "2026-12-14T13:06:32.360Z"
+		},
+		"https://web.dev": {
+			"ok": true,
+			"href": "/link-favicons/556466c9206c94ae.png",
+			"source": "https://www.gstatic.com/devrel-devsite/prod/v232d6f776a9644ee3096ba254fe535cb5225e90d24b04a7f40f8213a9d757ea9/web/images/favicon.png",
+			"bytes": 1089,
+			"fetchedAt": "2026-12-14T13:06:32.950Z"
+		},
+		"https://webliker.info": {
+			"ok": false,
+			"reason": "network",
+			"fetchedAt": "2026-12-14T13:11:04.476Z"
+		},
+		"https://whereisthemouse.com": {
+			"ok": true,
+			"href": "/link-favicons/e506ac953732b978.png",
+			"source": "https://id.otakuasset.com/toto88/toto88-icon.webp",
+			"bytes": 2915,
+			"fetchedAt": "2026-12-14T13:06:45.536Z"
+		},
+		"https://wonwon-eater.com": {
+			"ok": true,
+			"href": "/link-favicons/fd7c7b7f737b5ecb.png",
+			"source": "https://minodahoikuen.com/favicon.ico",
+			"bytes": 996,
+			"fetchedAt": "2026-12-14T13:11:03.957Z"
+		},
+		"https://wpt.fyi": {
+			"ok": true,
+			"href": "/link-favicons/e8a349b4e151cf07.png",
+			"source": "https://wpt.fyi/static/favicon.ico",
+			"bytes": 742,
+			"fetchedAt": "2026-12-14T13:11:07.026Z"
+		},
+		"https://www.amazon.co.jp": {
+			"ok": true,
+			"href": "/link-favicons/0548f51010d39ab9.png",
+			"source": "https://www.amazon.co.jp/favicon.ico",
+			"bytes": 309,
+			"fetchedAt": "2026-12-14T13:11:03.954Z"
+		},
+		"https://www.chezmoi.io": {
+			"ok": true,
+			"href": "/link-favicons/b729752211617332.png",
+			"source": "https://www.chezmoi.io/assets/images/favicon.png",
+			"bytes": 1804,
+			"fetchedAt": "2026-12-14T13:06:33.540Z"
+		},
+		"https://www.conventionalcommits.org": {
+			"ok": true,
+			"href": "/link-favicons/28fbdc61829b9a14.png",
+			"source": "https://www.conventionalcommits.org/favicon.ico",
+			"bytes": 1211,
+			"fetchedAt": "2026-12-14T13:11:05.688Z"
+		},
+		"https://www.diatec.co.jp": {
+			"ok": false,
+			"reason": "timeout",
+			"fetchedAt": "2026-12-14T13:11:06.021Z"
+		},
+		"https://www.family.co.jp": {
+			"ok": true,
+			"href": "/link-favicons/b6377dd9be72b3d5.png",
+			"source": "https://www.family.co.jp/content/dam/img/apple-touch-icon-precomposed.png",
+			"bytes": 890,
+			"fetchedAt": "2026-12-14T13:06:29.869Z"
+		},
+		"https://www.figma.com": {
+			"ok": true,
+			"href": "/link-favicons/b7c35620830c1f53.svg",
+			"source": "https://static.figma.com/app/icon/2/favicon.svg",
+			"bytes": 863,
+			"fetchedAt": "2026-12-14T13:06:45.056Z"
+		},
+		"https://www.futomi.com": {
+			"ok": true,
+			"href": "/link-favicons/bffcf8e0a56e00fc.png",
+			"source": "https://www.futomi.com/icon-192x192.png",
+			"bytes": 1046,
+			"fetchedAt": "2026-12-14T13:06:35.321Z"
+		},
+		"https://www.gather.town": {
+			"ok": true,
+			"href": "/link-favicons/47277dfa4f64e91e.png",
+			"source": "https://framerusercontent.com/images/qmQsrqb33A0TjdJh0dG40gMEUQM.png",
+			"bytes": 1442,
+			"fetchedAt": "2026-12-14T13:06:36.902Z"
+		},
+		"https://www.gatsbyjs.com": {
+			"ok": true,
+			"href": "/link-favicons/78b9ad66bb3e3492.png",
+			"source": "https://www.gatsbyjs.com/favicon-32x32.png?v=3ad5294f3fa6c06e2d07ab07c76df2cf",
+			"bytes": 1949,
+			"fetchedAt": "2026-12-14T13:06:35.213Z"
+		},
+		"https://www.jackfranklin.co.uk": {
+			"ok": true,
+			"href": "/link-favicons/2cb0ff6e5d2d81f1.png",
+			"source": "https://www.jackfranklin.co.uk/images/favicon/favicon-32x32.png",
+			"bytes": 1256,
+			"fetchedAt": "2026-12-14T13:06:45.525Z"
+		},
+		"https://www.jetbrains.com": {
+			"ok": true,
+			"href": "/link-favicons/1579de3583cc6284.svg",
+			"source": "https://www.jetbrains.com/icon.svg?r=1234",
+			"bytes": 700,
+			"fetchedAt": "2026-12-14T13:06:31.866Z"
+		},
+		"https://www.manypixels.co": {
+			"ok": true,
+			"href": "/link-favicons/5e5e2bebb6d49037.png",
+			"source": "https://cdn.prod.website-files.com/63a9cb71c629474d4ae334b9/64a5f701714b5fe13a08253f_favicons%201%20(2).png",
+			"bytes": 1142,
+			"fetchedAt": "2026-12-14T13:06:36.973Z"
+		},
+		"https://www.misterdonut.jp": {
+			"ok": true,
+			"href": "/link-favicons/ebf79a3117baa3a5.png",
+			"source": "https://www.misterdonut.jp/apple-touch-icon.png",
+			"bytes": 1015,
+			"fetchedAt": "2026-12-14T13:06:47.339Z"
+		},
+		"https://www.misuzu-gakuen.jp": {
+			"ok": true,
+			"href": "/link-favicons/030e0078345f97df.png",
+			"source": "https://www.misuzu-gakuen.jp/misuzu/wp-content/themes/misuzu/images/touch_icon.png",
+			"bytes": 2233,
+			"fetchedAt": "2026-12-14T13:06:23.903Z"
+		},
+		"https://www.npmjs.com": {
+			"ok": false,
+			"reason": "invalid-image",
+			"fetchedAt": "2026-12-14T13:11:04.799Z"
+		},
+		"https://www.oreilly.co.jp": {
+			"ok": true,
+			"href": "/link-favicons/82cf0dcdc976c29b.png",
+			"source": "https://www.oreilly.co.jp/favicon.ico",
+			"bytes": 936,
+			"fetchedAt": "2026-12-14T13:11:08.187Z"
+		},
+		"https://www.palettable.io": {
+			"ok": false,
+			"reason": "network",
+			"fetchedAt": "2026-12-14T13:11:04.042Z"
+		},
+		"https://www.pavlog.tokyo": {
+			"ok": false,
+			"reason": "network",
+			"fetchedAt": "2026-12-14T13:11:04.046Z"
+		},
+		"https://www.rasukarusan.com": {
+			"ok": true,
+			"href": "/link-favicons/1c7c3c55040ffe5c.png",
+			"source": "https://www.rasukarusan.com/icon/favicon",
+			"bytes": 2315,
+			"fetchedAt": "2026-12-14T13:06:47.024Z"
+		},
+		"https://www.reddit.com": {
+			"ok": true,
+			"href": "/link-favicons/1f15519acd2f1b74.png",
+			"source": "https://www.reddit.com/favicon.ico",
+			"bytes": 1497,
+			"fetchedAt": "2026-12-14T13:06:49.212Z"
+		},
+		"https://www.ruby-lang.org": {
+			"ok": true,
+			"href": "/link-favicons/6885fb6c4675da54.png",
+			"source": "https://www.ruby-lang.org/favicon.ico",
+			"bytes": 2140,
+			"fetchedAt": "2026-12-14T13:11:04.459Z"
+		},
+		"https://www.shoeisha.co.jp": {
+			"ok": true,
+			"href": "/link-favicons/85233c8eae0937e5.png",
+			"source": "https://www.shoeisha.co.jp/favicon.ico",
+			"bytes": 1254,
+			"fetchedAt": "2026-12-14T13:11:05.887Z"
+		},
+		"https://www.solidjs.com": {
+			"ok": false,
+			"reason": "invalid-image",
+			"fetchedAt": "2026-12-14T13:11:06.945Z"
+		},
+		"https://www.soumu.go.jp": {
+			"ok": true,
+			"href": "/link-favicons/7f5d451c35693680.png",
+			"source": "https://www.soumu.go.jp/favicon.ico",
+			"bytes": 1432,
+			"fetchedAt": "2026-12-14T13:11:05.174Z"
+		},
+		"https://www.timesy.dev": {
+			"ok": false,
+			"reason": "network",
+			"fetchedAt": "2026-12-14T13:11:08.325Z"
+		},
+		"https://www.typescriptlang.org": {
+			"ok": true,
+			"href": "/link-favicons/b12423dd348f0d0d.png",
+			"source": "https://www.typescriptlang.org/favicon-32x32.png?v=8944a05a8b601855de116c8a56d3b3ae",
+			"bytes": 1026,
+			"fetchedAt": "2026-12-14T13:06:48.374Z"
+		},
+		"https://www.udemy.com": {
+			"ok": false,
+			"reason": "invalid-image",
+			"fetchedAt": "2026-12-14T13:11:03.953Z"
+		},
+		"https://www.vitacraft.co.jp": {
+			"ok": true,
+			"href": "/link-favicons/341cb7ef1f2c3c8f.png",
+			"source": "https://www.vitacraft.co.jp/favicon.ico",
+			"bytes": 730,
+			"fetchedAt": "2026-12-14T13:11:08.984Z"
+		},
+		"https://www.w3.org": {
+			"ok": false,
+			"reason": "invalid-image",
+			"fetchedAt": "2026-12-14T13:11:08.773Z"
+		},
+		"https://www.youtube.com": {
+			"ok": true,
+			"href": "/link-favicons/eef5dfa6afa63b1f.png",
+			"source": "https://www.youtube.com/s/desktop/a7eea984/img/favicon_32x32.png",
+			"bytes": 392,
+			"fetchedAt": "2026-12-14T13:06:27.505Z"
+		},
+		"https://x.com": {
+			"ok": true,
+			"href": "/link-favicons/f8c5931ce830b7a9.png",
+			"source": "https://abs.twimg.com/favicons/twitter.3.ico",
+			"bytes": 471,
+			"fetchedAt": "2026-12-14T13:06:40.498Z"
+		},
+		"https://yushakobo.jp": {
+			"ok": true,
+			"href": "/link-favicons/8a18aa51765cc348.png",
+			"source": "https://yushakobo.jp/wp-content/uploads/2018/03/cropped-%E3%82%A2%E3%82%A4%E3%82%B3%E3%83%B3-32x32.png",
+			"bytes": 833,
+			"fetchedAt": "2026-12-14T13:06:33.330Z"
+		},
+		"https://zenn.dev": {
+			"ok": true,
+			"href": "/link-favicons/11cb92f09a08e67f.png",
+			"source": "https://static.zenn.studio/images/logo-transparent.png",
+			"bytes": 1107,
+			"fetchedAt": "2026-12-14T13:06:30.126Z"
+		},
+		"https://zsh.sourceforge.io": {
+			"ok": true,
+			"href": "/link-favicons/c6539652b38d5786.png",
+			"source": "https://zsh.sourceforge.io/favicon.ico",
+			"bytes": 1005,
+			"fetchedAt": "2026-12-14T13:11:08.381Z"
+		}
+	}
+}

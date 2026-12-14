@@ -7,6 +7,7 @@ import type { Options as RehypeExternalLinksOptions } from 'rehype-external-link
 import rehypeExternalLinksPlugin from 'rehype-external-links';
 import rehypeSlugPlugin from 'rehype-slug';
 import remarkDirective from 'remark-directive';
+import { rehypeLinkFavicon } from './rehype-link-favicon';
 import { remarkTips } from './remark-tips';
 
 /*
@@ -73,4 +74,5 @@ export const rehypePlugins: RehypePlugins = [
 			rel: ['noopener', 'noreferrer'],
 		} satisfies RehypeExternalLinksOptions,
 	],
+	rehypeLinkFavicon as RehypePlugins[number],
 ];
