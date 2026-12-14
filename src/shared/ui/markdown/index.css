@@ -824,7 +824,8 @@ h6:focus .header-anchor {
   box-shadow: none;
   color: #202020;
   font-style: normal;
-  font-weight: 600;
+  /* 600 maps to MOBO Bold. Keep the same 400 face as body copy. */
+  font-weight: 400;
   line-height: 2;
   quotes: none;
 }
