@@ -9,10 +9,12 @@
 @config "../../../../tailwind.config.mjs";
 @plugin "@tailwindcss/typography";
 
-/* Latin uses Poppins. Japanese falls through to MOBO (Regular for 400–500,
-   Bold for 600+; there is no SemiBold file). MOBO Fallback is the system
-   gothic with MOBO's vertical metrics, used only while the woff2 is swapping in.
-   Ascent 880 and descent 120 are the font's typo metrics at 1000 units per em. */
+/* Latin uses Poppins. Japanese falls through to MOBO. Each shipped face is
+   its own unicode-range set: Regular 400, SemiBold 600 when MOBO-SemiBold is
+   in the subset, Bold 700. A missing weight uses CSS font matching.
+   MOBO Fallback is the system gothic with MOBO's vertical metrics, used only
+   while the woff2 is swapping in. Ascent 880 and descent 120 are the font's
+   typo metrics at 1000 units per em. */
 @font-face {
   font-family: "MOBO Fallback";
   src:

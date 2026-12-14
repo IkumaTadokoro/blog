@@ -31,11 +31,16 @@ describe('MOBO chunks', () => {
 	const restCss = readFileSync(resolve(root, `public${manifest.restCss}`), 'utf8');
 	const ranges = [...parseRanges(coreCss), ...parseRanges(restCss)];
 
-	it('publishes the preloaded core files', () => {
-		for (const href of [manifest.regularCore, manifest.boldCore, manifest.restCss]) {
-			const path = resolve(root, `public${href}`);
+	it('publishes a core file for every shipped weight', () => {
+		const cssWeights = manifest.weights.map((item) => item.cssWeight);
+		expect(cssWeights).toContain(400);
+		expect(cssWeights).toContain(700);
+		expect(new Set(cssWeights).size).toBe(cssWeights.length);
+		for (const weight of manifest.weights) {
+			const path = resolve(root, `public${weight.core}`);
 			expect(statSync(path).size).toBeGreaterThan(0);
 		}
+		expect(statSync(resolve(root, `public${manifest.restCss}`)).size).toBeGreaterThan(0);
 	});
 
 	it('keeps kana and the most common kanji in the preloaded chunk', () => {

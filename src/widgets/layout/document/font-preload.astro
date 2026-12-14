@@ -2,24 +2,34 @@
 import fonts from "../../../shared/config/mobo-fonts.json";
 
 const path = Astro.url.pathname;
-// Article and talk pages put Japanese in a bold title above the fold.
+// Article and talk pages put a Japanese heading above the fold.
 // The home page and the blog index only need Regular for body copy.
-const preloadBold = path.startsWith("/talk") || /^\/blog\/.+/.test(path);
+const preloadHeading = path.startsWith("/talk") || /^\/blog\/.+/.test(path);
+const regular = fonts.weights.find((item) => item.cssWeight === 400);
+// Headings are Bold until MOBO-SemiBold is added to the subset. Then weight
+// 600 is the heading face, and that core is the one to preload.
+const heading =
+  fonts.weights.find((item) => item.cssWeight === 600) ??
+  fonts.weights.find((item) => item.cssWeight === 700);
 ---
 
-<link
-  rel="preload"
-  href={fonts.regularCore}
-  as="font"
-  type="font/woff2"
-  crossorigin
-  fetchpriority="high"
-/>
 {
-  preloadBold && (
+  regular && (
     <link
       rel="preload"
-      href={fonts.boldCore}
+      href={regular.core}
+      as="font"
+      type="font/woff2"
+      crossorigin
+      fetchpriority="high"
+    />
+  )
+}
+{
+  preloadHeading && heading && (
+    <link
+      rel="preload"
+      href={heading.core}
       as="font"
       type="font/woff2"
       crossorigin
