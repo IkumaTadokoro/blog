@@ -10,10 +10,9 @@ import ogImage from "./ogp.png";
 type Props = {
   title?: string;
   description?: string;
-  dot?: boolean;
 };
 
-const { title, description, dot } = Astro.props as Props;
+const { title, description } = Astro.props as Props;
 
 const pageTitle = title ?? Astro.url.pathname.replace(/^\/|\/$/g, "");
 const pageDescription = description ?? SITE.description;
@@ -44,7 +43,7 @@ const ogp = new URL(ogImage.src, Astro.site?.origin as string);
     <link rel="canonical" href={url} />
     <ThemeProvider />
   </head>
-  <body class="min-h-screen min-w-0 grid grid-rows-[auto_1fr_auto] bg-background" data-dot={dot}>
+  <body class="min-h-screen min-w-0 grid grid-rows-[auto_1fr_auto] bg-background">
     <Header />
     <main class="min-w-0">
       <div class="h-full max-w-screen-md mx-auto p-4 mb-8">
@@ -54,14 +53,3 @@ const ogp = new URL(ogImage.src, Astro.site?.origin as string);
     <Footer />
   </body>
 </html>
-
-<style scoped>
-body[data-dot="true"] {
-  background-image: radial-gradient(circle, #bcbcb940 1px, transparent 1px);
-  background-size: 10px 10px;
-}
-
-:global(html[data-theme="dark"]) body[data-dot="true"] {
-  background-image: radial-gradient(circle, rgb(255 255 255 / 0.1) 1px, transparent 1px);
-}
-</style>

@@ -1,13 +1,9 @@
 ---
-import { listBlog } from "../entities/blog/api";
-import BlogList from "../features/blog/ui/blog-list.astro";
 import Document from "../widgets/layout/document/index.astro";
 import "../shared/ui/markdown/index.css";
-
-const blogs = (await listBlog()).slice(0, 5); // Fetching only the first 10 blogs for the homepage
 ---
 
-<Document dot>
+<Document>
   <div class="prose space-y-6">
     <section class="space-y-4">
       <h1 class="font-bold text-foreground tracking-wider bg-background/80">
@@ -21,12 +17,6 @@ const blogs = (await listBlog()).slice(0, 5); // Fetching only the first 10 blog
         普段はWebフロントエンドをメインに開発しています。デザインシステムにも興味があり、共通コンポーネントの開発やガイドラインの整備などにも関心があります。
       </p>
       <p>趣味の開発では、小さく問題を解決するDevtoolを開発するのが好きです。</p>
-      <p>
-        得意な言語は TypeScript で、好きな言語は <a
-          target="_blank"
-          href="https://gleam.run/">Gleam</a
-        > です。
-      </p>
     </section>
     <section>
       <h2>Find me on</h2>
@@ -44,13 +34,6 @@ const blogs = (await listBlog()).slice(0, 5); // Fetching only the first 10 blog
           <a href="https://speakerdeck.com/ikumatadokoro">SpeakerDeck</a>
         </li>
       </ul>
-    </section>
-    <section>
-      <div class="flex justify-between items-baseline">
-        <h2>Recent Posts</h2>
-        <a href="/blog" class="font-en text-right"> blog → </a>
-      </div>
-      <BlogList page={blogs} />
     </section>
   </div>
 </Document>
