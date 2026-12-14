@@ -1,5 +1,5 @@
 ---
-title: "UI デザインの難しさ"
+title: "UIも2回デザインしたい"
 publishDate: 2026-12-14T21:29:56+09:00
 category: idea
 tags: ["アドベントカレンダー"]
