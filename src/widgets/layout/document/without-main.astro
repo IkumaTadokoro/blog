@@ -48,10 +48,10 @@ const ogp = new URL(ogImage.src, Astro.site?.origin as string);
   <body
     class="relative min-h-screen min-w-0 grid grid-rows-[auto_1fr_auto] bg-background"
   >
-    <Header />
-    <main class="min-w-0 px-4 py-10 sm:px-7">
+    <Header variant="article" />
+    <main class="min-w-0 px-4 pt-6 pb-10 sm:px-7">
       <slot />
     </main>
-    <Footer />
+    <Footer variant="article" />
   </body>
 </html>

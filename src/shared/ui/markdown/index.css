@@ -634,7 +634,8 @@ h6:focus .header-anchor {
   margin-bottom: 2em;
 }
 
-/* Article typography. Body 16/32, tracking 0.03em, measure 608px.
+/* Article typography. Body 16/32, tracking 0.03em.
+   Talk pages keep a 608px measure. Blog articles override to 680px.
    h2/h3 use the mobile sizes here and step up at 640px. Do not enable palt. */
 .article-body {
   --fs-title: 36px;
@@ -657,6 +658,11 @@ h6:focus .header-anchor {
   color: var(--foreground);
   line-break: strict;
   overflow-wrap: break-word;
+}
+
+.article-body.blog-article {
+  width: min(680px, 100%);
+  max-width: 680px;
 }
 
 .article-body a {
@@ -705,6 +711,17 @@ h6:focus .header-anchor {
   color: #878787;
 }
 
+/* Date block to the first body block. 32px mobile, 40px from 640px. */
+.article-body.blog-article hgroup {
+  margin-bottom: 32px;
+}
+
+@media (min-width: 640px) {
+  .article-body.blog-article hgroup {
+    margin-bottom: 40px;
+  }
+}
+
 .article-body p {
   margin-top: 0;
   margin-bottom: 24px;
@@ -739,9 +756,37 @@ h6:focus .header-anchor {
   margin-bottom: 8px;
 }
 
-.article-body :is(ul, ol, pre, blockquote, figure, table, hr, .expressive-code) {
+.article-body :is(pre, blockquote, figure, table, hr, .expressive-code) {
   margin-top: 40px;
   margin-bottom: 40px;
+}
+
+/* Lists share the 24px paragraph gap. Nested lists and items stay on the 8px rhythm. */
+.article-body :is(ul, ol) {
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+
+.article-body li :is(ul, ol) {
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+.article-body :is(ul, ol) > li > :first-child {
+  margin-top: 0;
+}
+
+.article-body :is(ul, ol) > li > :last-child {
+  margin-bottom: 0;
+}
+
+.article-body :is(ul, ol) > li > p {
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.article-body :is(ul, ol) > li > p:last-child {
+  margin-bottom: 0;
 }
 
 .article-body :is(h2, h3, h4) + p {
