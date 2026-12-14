@@ -15,10 +15,15 @@ import { remarkTips } from './remark-tips';
 
 const expressiveCodeOptions = {
 	defaultProps: {
-		wrap: true,
+		// Long lines scroll inside the block. Wrapping made them look unhighlighted.
+		wrap: false,
 		showLineNumbers: false,
 	},
-	themes: ['min-light', 'min-dark'],
+	// Everforest is a muted forest palette. min-light/min-dark painted plain text
+	// lavender on the charcoal surface, so tokens barely separated from the background.
+	themes: ['everforest-light', 'everforest-dark'],
+	// The header button owns the theme. Do not also follow prefers-color-scheme.
+	useDarkModeMediaQuery: false,
 	themeCssSelector: (theme) => {
 		if (theme.type === 'light') {
 			return `[data-theme='light']`;
@@ -28,28 +33,31 @@ const expressiveCodeOptions = {
 	},
 	plugins: [pluginLineNumbers()],
 	styleOverrides: {
-		borderRadius: '0px',
+		borderRadius: '12px',
 		borderWidth: '1px',
 		borderColor: ['#5c635e', '#d0ccb4'],
 		codeBackground: ['#3a3f3c', '#f5f4ef'],
-		codeForeground: ['#e8e6e1', '#1a1a1a'],
+		codeForeground: ['#e6e4df', '#1a1a1a'],
 		codeFontFamily: 'var(--font-mono), ui-monospace, SFMono-Regular, Menlo, monospace',
-		codeFontSize: '13.09px',
+		codeFontSize: '13px',
 		codeFontWeight: '400',
-		codeLineHeight: '24px',
-		codePaddingBlock: '16px',
-		codePaddingInline: '24px',
-		uiFontFamily: 'var(--font-sans), sans-serif',
-		uiFontSize: '12px',
-		uiPaddingBlock: '0.75em',
+		codeLineHeight: '21px',
+		codePaddingBlock: '14px',
+		codePaddingInline: '16px',
+		gutterBorderWidth: '0px',
+		uiFontFamily: 'var(--font-mono), ui-monospace, SFMono-Regular, Menlo, monospace',
+		uiFontSize: '13px',
+		uiPaddingBlock: '0px',
 		frames: {
 			shadowColor: 'transparent',
 			frameBoxShadowCssValue: 'none',
 			editorBackground: ['#3a3f3c', '#f5f4ef'],
-			editorTabBarBackground: ['#3a3f3c', '#f5f4ef'],
-			editorActiveTabBackground: ['#3a3f3c', '#f5f4ef'],
+			editorTabBarBackground: 'transparent',
+			editorActiveTabBackground: 'transparent',
+			editorActiveTabForeground: ['#aba89f', '#878787'],
 			terminalBackground: ['#3a3f3c', '#f5f4ef'],
-			terminalTitlebarBackground: ['#222623', '#eeeee8'],
+			terminalTitlebarBackground: 'transparent',
+			terminalTitlebarForeground: ['#aba89f', '#878787'],
 			tooltipSuccessBackground: '#5a7a32',
 			tooltipSuccessForeground: '#ffffff',
 		},
