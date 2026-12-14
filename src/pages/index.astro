@@ -1,10 +1,6 @@
 ---
-import { listBlog } from "../entities/blog/api";
-import BlogList from "../features/blog/ui/blog-list.astro";
 import Document from "../widgets/layout/document/index.astro";
 import "../shared/ui/markdown/index.css";
-
-const blogs = (await listBlog()).slice(0, 5); // Fetching only the first 10 blogs for the homepage
 ---
 
 <Document>
@@ -38,13 +34,6 @@ const blogs = (await listBlog()).slice(0, 5); // Fetching only the first 10 blog
           <a href="https://speakerdeck.com/ikumatadokoro">SpeakerDeck</a>
         </li>
       </ul>
-    </section>
-    <section>
-      <div class="flex justify-between items-baseline">
-        <h2>Recent Posts</h2>
-        <a href="/blog" class="font-en text-right"> blog → </a>
-      </div>
-      <BlogList page={blogs} />
     </section>
   </div>
 </Document>
