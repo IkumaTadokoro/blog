@@ -1,8 +1,8 @@
+/** デザイン A（ライト）。 */
 export const OG_COLORS = {
-	background: '#1a1d1b',
-	foreground: '#e6e4df',
-	muted: '#aba89f',
-	line: 'rgba(230, 228, 223, 0.2)',
+	background: '#edede9',
+	foreground: '#1a1a1a',
+	muted: '#6f6d66',
 } as const;
 
 export const OG_SIZE = { width: 1200, height: 630 } as const;

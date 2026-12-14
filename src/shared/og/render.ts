@@ -64,12 +64,7 @@ function logoImage(height: number): ReactElement {
 
 const FONT_FAMILY = 'Poppins, MOBO';
 const LINE_HEIGHT = 1.38;
-const TITLE_BOX = {
-	left: 96,
-	top: 196,
-	width: OG_SIZE.width - 96 * 2,
-	height: 330,
-} as const;
+const TITLE_BOX = { left: 88, top: 84, width: 1024 } as const;
 const FONT_SIZES = [88, 80, 68, 62, 56, 52, 48, 44, 40, 36];
 const MAX_LINES = 3;
 const WIDTH_STEP = 8;
@@ -152,48 +147,23 @@ function siteName(): ReactElement {
 			display: 'flex',
 			fontFamily: FONT_FAMILY,
 			fontWeight: 500,
-			fontSize: 26,
-			letterSpacing: 26 * 0.04,
+			fontSize: 28,
+			letterSpacing: 28 * 0.04,
 			color: OG_COLORS.muted,
 		},
 		OG_SITE_NAME,
 	);
 }
 
-function card(title?: string, fit?: Awaited<ReturnType<typeof fitTitle>>): ReactElement {
-	const children: Array<Child> = [
-		h('div', {
-			position: 'absolute',
-			left: 36,
-			top: 36,
-			right: 36,
-			bottom: 36,
-			border: `2px solid ${OG_COLORS.line}`,
-			borderRadius: 20,
-		}),
-		h(
-			'div',
-			{ position: 'absolute', left: 96, top: 84, display: 'flex', alignItems: 'center' },
-			[logoImage(44), h('div', { display: 'flex', marginLeft: 18 }, siteName())],
-		),
-	];
-	if (title && fit) {
-		children.push(
-			h(
-				'div',
-				{
-					position: 'absolute',
-					left: TITLE_BOX.left,
-					top: TITLE_BOX.top,
-					width: TITLE_BOX.width,
-					height: TITLE_BOX.height,
-					display: 'flex',
-					alignItems: 'center',
-				},
-				titleText(fit.segments, fit.size, fit.width),
-			),
-		);
-	}
+/** 左上にタイトル、左下にロゴ（とサイト名）を置く。 */
+function card(
+	_title: string,
+	fit: Awaited<ReturnType<typeof fitTitle>>,
+	withSiteName: boolean,
+): ReactElement {
+	const footer: Array<Child> = [logoImage(52)];
+	if (withSiteName)
+		footer.push(h('div', { display: 'flex', marginLeft: 20 }, siteName()));
 	return h(
 		'div',
 		{
@@ -203,7 +173,29 @@ function card(title?: string, fit?: Awaited<ReturnType<typeof fitTitle>>): React
 			height: OG_SIZE.height,
 			background: OG_COLORS.background,
 		},
-		children,
+		[
+			h(
+				'div',
+				{
+					position: 'absolute',
+					left: TITLE_BOX.left,
+					top: TITLE_BOX.top,
+					display: 'flex',
+				},
+				titleText(fit.segments, fit.size, fit.width),
+			),
+			h(
+				'div',
+				{
+					position: 'absolute',
+					left: 88,
+					bottom: 68,
+					display: 'flex',
+					alignItems: 'center',
+				},
+				footer,
+			),
+		],
 	);
 }
 
@@ -218,62 +210,16 @@ async function toPng(
 
 /** 記事タイトル入りの 1200x630 OGP 画像。 */
 export async function renderArticleOg(title: string): Promise<Buffer> {
-	return toPng(card(title, await fitTitle(title)), OG_SIZE.width, OG_SIZE.height);
+	return toPng(card(title, await fitTitle(title), true), OG_SIZE.width, OG_SIZE.height);
 }
 
-/** タイトルなし（サイト名のみ）の 1200x630 OGP 画像。記事以外のページ用。 */
+/** 記事以外のページ用。タイトル位置にサイト名、左下にロゴだけを置く。 */
 export async function renderSiteOg(): Promise<Buffer> {
-	const element = h(
-		'div',
-		{
-			position: 'relative',
-			display: 'flex',
-			width: OG_SIZE.width,
-			height: OG_SIZE.height,
-			background: OG_COLORS.background,
-		},
-		[
-			h('div', {
-				position: 'absolute',
-				left: 36,
-				top: 36,
-				right: 36,
-				bottom: 36,
-				border: `2px solid ${OG_COLORS.line}`,
-				borderRadius: 20,
-			}),
-			h(
-				'div',
-				{
-					position: 'absolute',
-					left: 0,
-					top: 0,
-					right: 0,
-					bottom: 0,
-					display: 'flex',
-					alignItems: 'center',
-					justifyContent: 'center',
-				},
-				[
-					logoImage(150),
-					h(
-						'div',
-						{
-							display: 'flex',
-							marginLeft: 40,
-							fontFamily: FONT_FAMILY,
-							fontWeight: 600,
-							fontSize: 84,
-							letterSpacing: 84 * 0.01,
-							color: OG_COLORS.foreground,
-						},
-						OG_SITE_NAME,
-					),
-				],
-			),
-		],
+	return toPng(
+		card(OG_SITE_NAME, await fitTitle(OG_SITE_NAME), false),
+		OG_SIZE.width,
+		OG_SIZE.height,
 	);
-	return toPng(element, OG_SIZE.width, OG_SIZE.height);
 }
 
 /** X の summary カード用の正方形ロゴ画像。 */
