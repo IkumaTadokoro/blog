@@ -820,33 +820,129 @@ h6:focus .header-anchor {
   border-radius: 2px;
 }
 
+/* Code blocks. Paper surface, 12px radius, 13/21 Geist Mono.
+   Filename titles sit above the block. Long lines scroll, they do not wrap. */
+.article-body {
+  --code-surface: #f5f4ef;
+  --code-border: #d0ccb4;
+  --code-fg: #1a1a1a;
+}
+
 .article-body pre,
 .article-body .expressive-code pre {
   letter-spacing: 0;
-  border-radius: 0;
 }
 
 .article-body pre {
-  background: #f5f4ef;
-  color: #1a1a1a;
-  border: 1px solid #d0ccb4;
-  padding: 16px 24px;
-  font-size: var(--fs-cap);
-  line-height: 24px;
+  background: var(--code-surface);
+  color: var(--code-fg);
+  border: 1px solid var(--code-border);
+  border-radius: 12px;
+  padding: 14px 16px;
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 21px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+}
+
+.article-body .expressive-code {
+  max-width: 100%;
+  min-width: 0;
+}
+
+.article-body .expressive-code .frame {
+  --button-spacing: 0.4rem;
+  background: transparent;
+  box-shadow: none;
+}
+
+.article-body .expressive-code .frame.has-title .header,
+.article-body .expressive-code .frame.is-terminal.has-title .header {
+  display: flex;
+  align-items: baseline;
+  justify-content: flex-start;
+  margin: 0;
+  padding: 0 2px 8px;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  color: var(--muted);
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+  letter-spacing: 0;
+}
+
+.article-body .expressive-code .frame.is-terminal:not(.has-title) .header {
+  display: none;
+}
+
+.article-body .expressive-code .frame .header::before,
+.article-body .expressive-code .frame .header::after,
+.article-body .expressive-code .frame .title::before,
+.article-body .expressive-code .frame .title::after {
+  content: none;
+  display: none;
+  border: 0;
+}
+
+.article-body .expressive-code .frame .title {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  color: var(--muted);
+  font: inherit;
+  letter-spacing: 0;
+}
+
+.article-body .expressive-code .frame.has-title pre,
+.article-body .expressive-code .frame.is-terminal pre {
+  border: 1px solid var(--code-border);
+  border-radius: 12px;
+}
+
+.article-body .expressive-code .frame.has-title pre > code,
+.article-body .expressive-code .frame.is-terminal pre > code {
+  border: 0;
+  border-radius: 0;
 }
 
 .article-body .expressive-code pre {
   margin: 0;
   padding: 0;
-  background: var(--ec-codeBg, #f5f4ef);
-  border: 1px solid var(--ec-brdCol, #d0ccb4);
-  color: unset;
+  background: var(--ec-codeBg, var(--code-surface));
+  border: 1px solid var(--ec-brdCol, var(--code-border));
+  border-radius: 12px;
+  color: var(--ec-codeFg, var(--code-fg));
   font-size: unset;
   line-height: unset;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+}
+
+.article-body .expressive-code pre > code {
+  min-width: 0;
+  width: 100%;
 }
 
 .article-body .expressive-code :is(pre, code, .ec-line) {
   letter-spacing: 0;
+}
+
+/* Token colors live on --0 (light) and --1 (dark). Prose sets a single color
+   on code, and Expressive Code paints tokens with a :where() rule that loses
+   to it. Restate the token color at a higher specificity. */
+.article-body .expressive-code .ec-line span[style^="--"] {
+  color: var(--0, inherit);
+  background-color: var(--0bg, transparent);
+  font-style: var(--0fs, inherit);
+  font-weight: var(--0fw, inherit);
+  text-decoration: var(--0td, inherit);
 }
 
 .article-body .expressive-code .copy .feedback {
@@ -924,16 +1020,30 @@ html[data-theme="dark"] .article-body :not(pre) > code {
   color: var(--foreground);
 }
 
+html[data-theme="dark"] .article-body {
+  --code-surface: #3a3f3c;
+  --code-border: #5c635e;
+  --code-fg: #e6e4df;
+}
+
 html[data-theme="dark"] .article-body pre {
-  background: #3a3f3c;
-  color: #e8e6e1;
-  border-color: #5c635e;
+  background: var(--code-surface);
+  color: var(--code-fg);
+  border-color: var(--code-border);
 }
 
 html[data-theme="dark"] .article-body .expressive-code pre {
-  background: var(--ec-codeBg, #3a3f3c);
-  border-color: var(--ec-brdCol, #5c635e);
-  color: unset;
+  background: var(--ec-codeBg, var(--code-surface));
+  border-color: var(--ec-brdCol, var(--code-border));
+  color: var(--ec-codeFg, var(--code-fg));
+}
+
+html[data-theme="dark"] .article-body .expressive-code .ec-line span[style^="--"] {
+  color: var(--1, inherit);
+  background-color: var(--1bg, transparent);
+  font-style: var(--1fs, inherit);
+  font-weight: var(--1fw, inherit);
+  text-decoration: var(--1td, inherit);
 }
 
 html[data-theme="dark"] .article-body blockquote {
