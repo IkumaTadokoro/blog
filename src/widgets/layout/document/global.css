@@ -9,9 +9,9 @@
 @config "../../../../tailwind.config.mjs";
 @plugin "@tailwindcss/typography";
 
-/* Body text uses MOBO Regular. Headings and bold text use MOBO Bold.
-   Weight 500 is unused on published pages, so it shares Regular.
-   600+ map to Bold. SemiBold is not shipped. */
+/* Latin/English uses Poppins (400, 500, 600, 700, 800 from @fontsource).
+   Japanese falls through to MOBO: Regular for 400–500, Bold for 600+.
+   MOBO has no SemiBold file. */
 @font-face {
   font-family: "MOBO";
   src: url("/fonts/mobo/MOBO-Regular.woff2") format("woff2");
@@ -503,7 +503,7 @@
 }
 
 @theme {
-  --font-sans: "MOBO", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+  --font-sans: "Poppins", "MOBO", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
   --font-en: "Poppins", "MOBO", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", Meiryo, "Helvetica Neue", Arial, sans-serif;
   --font-mono: "Geist Mono Variable", monospace;
 
