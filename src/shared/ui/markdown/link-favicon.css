@@ -6,6 +6,8 @@
 	gap: 0.28em;
 	white-space: nowrap;
 	max-width: 100%;
+	/* An inline-flex box does not receive the link underline, so repeat it. */
+	text-decoration: inherit;
 }
 
 .article-body a img.link-favicon {

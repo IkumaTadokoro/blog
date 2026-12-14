@@ -552,12 +552,29 @@ code {
   margin: 2em 0;
 }
 
+/*
+ * Link underline, matched to leouiux.dev/writing/where-you-will-land:
+ * a real underline (skip-ink on), 1px thick, offset 0.18em (3px at their 17px),
+ * drawn in the text colour at 12% alpha. Hover brings it to full strength.
+ */
 .prose a {
+  --link-underline-alpha: 12%;
   font-weight: inherit;
-  text-decoration: none;
-  border-bottom: 1px solid rgba(125, 125, 125, 0.3);
-  padding-bottom: px;
-  transition: border 0.3s ease-in-out;
+  text-decoration-line: underline;
+  text-decoration-style: solid;
+  text-decoration-thickness: 1px;
+  text-decoration-color: color-mix(
+    in srgb,
+    currentColor var(--link-underline-alpha),
+    transparent
+  );
+  text-decoration-skip-ink: auto;
+  text-underline-offset: 0.18em;
+  transition: text-decoration-color 0.2s ease-in-out;
+}
+
+html[data-theme="dark"] .prose a {
+  --link-underline-alpha: 13%;
 }
 
 * + .prose p > a {
@@ -565,7 +582,7 @@ code {
 }
 
 .prose a:hover {
-  border-bottom: 1px solid var(--fg);
+  text-decoration-color: currentColor;
 }
 
 .prose a code {
