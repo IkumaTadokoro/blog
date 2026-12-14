@@ -117,7 +117,7 @@ export async function fitTitle(
 	title: string,
 ): Promise<{ segments: Array<string>; size: number; width: number; lines: number }> {
 	const segments = segmentTitle(title);
-	const fullWidth = TITLE_BOX.width;
+	const fullWidth: number = TITLE_BOX.width;
 	let smallest = {
 		size: FONT_SIZES[FONT_SIZES.length - 1] as number,
 		width: fullWidth,
