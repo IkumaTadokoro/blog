@@ -52,13 +52,42 @@ describe('injectFavicon', () => {
 		});
 	});
 
-	it('does not nowrap a long URL', () => {
+	it('pins a long Japanese title to the first word so the rest can wrap', () => {
+		const label = 'データベース中心の設計になってしまう問題と闘う - laiso';
+		const node = anchor([text(label)]);
+		injectFavicon(node, '/link-favicons/laiso.png');
+
+		expect(visibleText(leadElement(node).children)).toBe('データベース');
+		expect(node.children[1]).toMatchObject({
+			type: 'text',
+			value: '中心の設計になってしまう問題と闘う - laiso',
+		});
+	});
+
+	it('keeps a long URL breakable after the scheme', () => {
 		const url = 'https://example.com/very/long/path/that-exceeds-limit';
 		const node = anchor([text(url)]);
 		injectFavicon(node, '/link-favicons/example.png');
 
-		expect(visibleText(leadElement(node).children)).toBe('');
-		expect(node.children[1]).toMatchObject({ type: 'text', value: url });
+		expect(visibleText(leadElement(node).children)).toBe('https://');
+		expect(node.children[1]).toMatchObject({
+			type: 'text',
+			value: 'example.com/very/long/path/that-exceeds-limit',
+		});
+	});
+
+	it('does not nowrap a single token wider than the column', () => {
+		const label = 'W'.repeat(40);
+		const node = anchor([text(label)]);
+		injectFavicon(node, '/link-favicons/example.png');
+
+		const pinned = visibleText(leadElement(node).children);
+		expect(pinned.length).toBeGreaterThan(0);
+		expect(pinned.length).toBeLessThan(label.length);
+		expect(node.children[1]).toMatchObject({
+			type: 'text',
+			value: label.slice(pinned.length),
+		});
 	});
 
 	it('keeps a short code label outside the code chip', () => {

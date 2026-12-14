@@ -1,11 +1,21 @@
 /**
- * Short labels stay on one line with the icon. Latin labels can be longer
- * because the glyphs are narrow; CJK labels stay shorter so a 390px column
- * does not overflow. Longer labels only pin the icon to a short first word.
+ * The icon stays on the same line as the text it introduces. A label that
+ * fits the narrowest article line stays together. A longer label pins the
+ * icon to the first word (and its trailing punctuation, such as "https://")
+ * so the rest wraps with the paragraph. Japanese has no spaces, so the word
+ * comes from the segmenter rather than from a whitespace token.
+ *
+ * Budget: 360px viewport, 16px page padding on each side, 1.75em list inset.
+ * Advances are the article's 16px / 0.03em tracking, measured with MOBO for
+ * CJK and Poppins W for Latin, so a nowrap run cannot widen the page.
  */
-const SHORT_WORD = 24;
-const LATIN_LABEL = 48;
-const CJK_LABEL = 18;
+const ICON_PX = 16 + 0.28 * 16;
+const LINE_PX = 360 - 32 - 1.75 * 16;
+const CJK_PX = 16.5;
+const LATIN_PX = 15.6;
+
+const wordSegmenter = new Intl.Segmenter('ja', { granularity: 'word' });
+const graphemeSegmenter = new Intl.Segmenter('ja', { granularity: 'grapheme' });
 
 const INLINE_TAG = new Set([
 	'code',
@@ -40,7 +50,7 @@ export const injectFavicon = (anchor: HastElement, src: string): void => {
 
 	const img = faviconImage(src);
 	const visible = visibleText(anchor.children).trim();
-	if (visible.length > 0 && charLength(visible) <= labelLimit(visible)) {
+	if (visible.length > 0 && fitsWithIcon(visible)) {
 		anchor.children = [leadSpan([img, ...anchor.children])];
 		return;
 	}
@@ -53,8 +63,8 @@ export const injectFavicon = (anchor: HastElement, src: string): void => {
 
 	const node = anchor.children[index];
 	if (node?.type === 'text') {
-		const split = firstWord(node.value);
-		if (split && charLength(split.word) <= SHORT_WORD) {
+		const split = firstPin(node.value);
+		if (split) {
 			const next: Array<HastContent> = [...anchor.children.slice(0, index)];
 			if (split.leadWs) next.push({ type: 'text', value: split.leadWs });
 			next.push(leadSpan([img, { type: 'text', value: split.word }]));
@@ -67,8 +77,7 @@ export const injectFavicon = (anchor: HastElement, src: string): void => {
 
 	if (node?.type === 'element' && INLINE_TAG.has(node.tagName)) {
 		const raw = visibleText(node.children).trim();
-		const split = firstWord(raw);
-		if (split && split.rest.trim() === '' && charLength(split.word) <= SHORT_WORD) {
+		if (raw.length > 0 && fitsWithIcon(raw)) {
 			anchor.children = [
 				...anchor.children.slice(0, index),
 				leadSpan([img, node]),
@@ -170,17 +179,49 @@ export const visibleText = (children: Array<HastContent>): string => {
 		.join('');
 };
 
-const firstWord = (
+const firstPin = (
 	value: string,
 ): { leadWs: string; word: string; rest: string } | null => {
-	const match = /^(\s*)(\S+)([\s\S]*)$/.exec(value);
-	if (!match?.[2]) return null;
-	return { leadWs: match[1] ?? '', word: match[2], rest: match[3] ?? '' };
+	const leadWs = /^\s*/.exec(value)?.[0] ?? '';
+	const body = value.slice(leadWs.length);
+	if (body.length === 0) return null;
+
+	let end = 0;
+	let seenWord = false;
+	for (const segment of wordSegmenter.segment(body)) {
+		const space = /^\s+$/.test(segment.segment);
+		if (seenWord && (segment.isWordLike || space)) break;
+		if (segment.isWordLike) seenWord = true;
+		end = segment.index + segment.segment.length;
+	}
+
+	let word = body.slice(0, end);
+	let rest = body.slice(end);
+	if (!fitsWithIcon(word)) {
+		const prefix = longestPrefix(word);
+		rest = word.slice(prefix.length) + rest;
+		word = prefix;
+	}
+	return { leadWs, word, rest };
 };
 
-const charLength = (value: string): number => [...value].length;
+const longestPrefix = (value: string): string => {
+	let prefix = '';
+	for (const segment of graphemeSegmenter.segment(value)) {
+		const next = prefix + segment.segment;
+		if (prefix && !fitsWithIcon(next)) break;
+		prefix = next;
+	}
+	return prefix;
+};
 
-const labelLimit = (value: string): number => {
-	const wide = [...value].some((char) => (char.codePointAt(0) ?? 0) > 0x24f);
-	return wide ? CJK_LABEL : LATIN_LABEL;
+const fitsWithIcon = (value: string): boolean => textPx(value) + ICON_PX <= LINE_PX;
+
+const textPx = (value: string): number => {
+	let px = 0;
+	for (const char of value) {
+		const code = char.codePointAt(0) ?? 0;
+		px += code > 0x24f ? CJK_PX : LATIN_PX;
+	}
+	return px;
 };
