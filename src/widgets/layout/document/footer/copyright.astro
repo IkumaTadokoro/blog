@@ -4,13 +4,10 @@ import { SITE } from "../../../../shared/config/site";
 const { publishedYear, author } = SITE;
 const today = new Date();
 const currentYear = today.getFullYear().toString();
+const yearLabel =
+  publishedYear >= currentYear
+    ? publishedYear
+    : `${publishedYear} - ${currentYear}`;
 ---
 
-<p class="text-xs text-muted font-en">
-  © {
-    publishedYear >= currentYear
-      ? publishedYear
-      : `${publishedYear} - ${currentYear}`
-  }
-  {author}
-</p>
+<p class="text-xs text-muted font-en">{`© ${yearLabel} ${author}`}</p>

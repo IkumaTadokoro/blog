@@ -2,11 +2,18 @@
 import ThemeSelector from "../../../../features/select-theme/ui/theme-selector/index.astro";
 import Link from "../../../../shared/ui/link/index.astro";
 import SiteLogo from "./site-logo/site-logo.astro";
+
+interface Props {
+  variant?: "default" | "article";
+}
+
+const { variant = "default" } = Astro.props;
 ---
 
 <header class="pb-4 sm:pb-0 sm:sticky sm:top-0">
   <nav class="flex items-center justify-between mx-auto mt-4 sm:my-4 px-4">
     <SiteLogo />
+    {variant !== "article" && (
     <div class="flex items-center gap-4">
       <div class="flex items-center gap-4 pr-4 border-r border-hairline">
         <a href="https://github.com/IkumaTadokoro" target="_blank" class="text-foreground/80">
@@ -55,5 +62,6 @@ import SiteLogo from "./site-logo/site-logo.astro";
       </Link>
       <ThemeSelector />
     </div>
+    )}
   </nav>
 </header>

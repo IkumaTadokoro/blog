@@ -634,7 +634,8 @@ h6:focus .header-anchor {
   margin-bottom: 2em;
 }
 
-/* Article typography. Body 16/32, tracking 0.03em, measure 608px.
+/* Article typography. Body 16/32, tracking 0.03em.
+   Talk pages keep a 608px measure. Blog articles override to 680px.
    h2/h3 use the mobile sizes here and step up at 640px. Do not enable palt. */
 .article-body {
   --fs-title: 36px;
@@ -657,6 +658,11 @@ h6:focus .header-anchor {
   color: var(--foreground);
   line-break: strict;
   overflow-wrap: break-word;
+}
+
+.article-body.blog-article {
+  width: min(680px, 100%);
+  max-width: 680px;
 }
 
 .article-body a {
