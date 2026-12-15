@@ -27,6 +27,9 @@ const pageTitlePrefixed = pageTitle
   ? `${pageTitle} | ${SITE.title}`
   : SITE.title;
 
+// 共有カード用タイトルはサイト名の接尾辞なし。トップなどタイトルが空のページはサイト名だけにする。
+const shareTitle = pageTitle || SITE.title;
+
 const url = new URL(Astro.url.pathname, Astro.site);
 const ogp = new URL(ogImagePath ?? DEFAULT_OG_IMAGE_PATH, Astro.site);
 const twitterImage = new URL(SQUARE_LOGO_IMAGE_PATH, Astro.site);
@@ -40,17 +43,22 @@ const twitterImage = new URL(SQUARE_LOGO_IMAGE_PATH, Astro.site);
     <FontPreload />
     <meta name="description" content={pageDescription} />
     <meta name="Hatena::Bookmark" content="nocomment" />
+    {/*
+      Slack などは og と twitter の同名プロパティのうち先に書かれた方を採用するため、
+      小さいサムネイル向けの正方形ロゴ (twitter:image) を og:image より前に置く。
+      大きいカード (og:image 1200x630) は og:image のまま。
+    */}
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:image" content={twitterImage} />
+    <meta name="twitter:creator" content="@ikumatdkr" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={SITE.title} />
     <meta property="og:url" content={url} />
-    <meta property="og:title" content={pageTitlePrefixed} />
+    <meta property="og:title" content={shareTitle} />
     <meta property="og:description" content={pageDescription} />
     <meta property="og:image" content={ogp} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta name="twitter:card" content="summary" />
-    <meta name="twitter:image" content={twitterImage} />
-    <meta name="twitter:creator" content="@ikumatdkr" />
     <title>{pageTitlePrefixed}</title>
     <link rel="icon" href="/favicon.ico" />
     <link rel="canonical" href={url} />
