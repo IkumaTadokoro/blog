@@ -554,23 +554,62 @@ code {
 
 /*
  * Link underline, matched to leouiux.dev/writing/where-you-will-land:
- * a real underline (skip-ink on), 1px thick, offset 0.18em (3px at their 17px),
- * drawn in the text colour at 12% alpha. Hover brings it to full strength.
+ * 1px thick, about 0.18em below the baseline, drawn in the text colour at 12%
+ * alpha (13% in dark). Hover brings it to full strength.
+ *
+ * It is a background gradient, not text-decoration. text-decoration is painted
+ * per text fragment (the favicon lead span, the Japanese run, the Latin run),
+ * and each fragment snaps its own position and thickness to device pixels, so
+ * the line stepped up and down along a mixed link. A background is one box
+ * tied to the primary font (Poppins), so the whole link shares one y and one
+ * thickness, and with box-decoration-break: slice it runs on across wrapped lines.
  */
+@property --link-underline-color {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: transparent;
+}
+
 .prose a {
   --link-underline-alpha: 12%;
-  font-weight: inherit;
-  text-decoration-line: underline;
-  text-decoration-style: solid;
-  text-decoration-thickness: 1px;
-  text-decoration-color: color-mix(
+  --link-underline-start: 0px;
+  --link-underline-bottom: 0.11em;
+  --link-underline-color: color-mix(
     in srgb,
     currentColor var(--link-underline-alpha),
     transparent
   );
-  text-decoration-skip-ink: auto;
-  text-underline-offset: 0.18em;
-  transition: text-decoration-color 0.2s ease-in-out;
+  font-weight: inherit;
+  text-decoration: none;
+  background-image: linear-gradient(
+    var(--link-underline-color),
+    var(--link-underline-color)
+  );
+  background-repeat: no-repeat;
+  background-size: calc(100% - var(--link-underline-start)) 1px;
+  background-position: var(--link-underline-start) calc(100% - var(--link-underline-bottom));
+  box-decoration-break: slice;
+  transition: --link-underline-color 0.2s ease-in-out;
+}
+
+/* Keep the line off the favicon (16px icon + gap, see link-favicon.css). */
+.prose a:has(.link-favicon-lead) {
+  --link-underline-start: calc(16px + var(--link-favicon-gap));
+}
+
+/*
+ * Block-level links (the /blog list uses inline-block + truncate) paint the
+ * background over the whole line box, which is taller than the font's content
+ * area by half the leading: (1.8em line-height - 1.4em Poppins) / 2 = 0.2em.
+ */
+.prose a:is(.inline-block, .block) {
+  --link-underline-bottom: 0.31em;
+}
+
+/* Image-only links and the hidden heading anchors have no text to underline. */
+.prose a:has(> img:only-child),
+.prose a[aria-hidden="true"] {
+  background-image: none;
 }
 
 html[data-theme="dark"] .prose a {
@@ -582,7 +621,7 @@ html[data-theme="dark"] .prose a {
 }
 
 .prose a:hover {
-  text-decoration-color: currentColor;
+  --link-underline-color: currentColor;
 }
 
 .prose a code {

@@ -1,13 +1,21 @@
 /* External-link favicons injected into article markdown. */
+.article-body a {
+	/* Icon to text distance (was 0.28em). Also read by the underline start. */
+	--link-favicon-gap: 0.35em;
+}
+
 .article-body a .link-favicon-lead {
 	display: inline-flex;
-	align-items: center;
-	vertical-align: middle;
-	gap: 0.28em;
+	/*
+	 * Sit on the text baseline like the rest of the link. With
+	 * vertical-align: middle the first word rendered about 0.6px lower than
+	 * the words after it. The icon is lowered back into place below.
+	 */
+	align-items: baseline;
+	vertical-align: baseline;
+	gap: var(--link-favicon-gap);
 	white-space: nowrap;
 	max-width: 100%;
-	/* An inline-flex box does not receive the link underline, so repeat it. */
-	text-decoration: inherit;
 }
 
 .article-body a img.link-favicon {
@@ -27,6 +35,9 @@
 	transform: none;
 	object-fit: contain;
 	flex: none;
+	/* Baseline alignment puts the icon's bottom edge on the baseline; drop it to the old centre. */
+	position: relative;
+	top: 0.225em;
 }
 
 .article-body a .link-favicon-lead > :is(code, strong, em, span) {
