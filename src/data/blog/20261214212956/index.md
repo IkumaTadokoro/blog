@@ -4,7 +4,7 @@ publishDate: 2026-12-14T21:29:56+09:00
 category: idea
 tags: ["アドベントカレンダー"]
 draft: false
-description: "今回は自分なりに UI デザインをする際にどういうことを考えているかを書いてみます。"
+description: "この記事はエス・エム・エスアドベントカレンダー2026の16日目の記事です"
 ---
 
 この記事は[エス・エム・エス Advent Calendar](https://qiita.com/advent-calendar/2026/bm-sms) の 16 日目の記事です。
