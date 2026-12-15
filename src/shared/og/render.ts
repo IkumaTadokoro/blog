@@ -3,6 +3,7 @@ import path from 'node:path';
 import type { ReactElement } from 'react';
 import satori, { type Font } from 'satori';
 import sharp from 'sharp';
+import { leadingBracketBearing } from './bracket';
 import { LOGO_PATH, LOGO_STROKE_WIDTH, LOGO_VIEW_BOX } from './logo';
 import { OG_COLORS, OG_SITE_NAME, OG_SIZE } from './palette';
 import { segmentTitle } from './segment';
@@ -69,7 +70,12 @@ const FONT_SIZES = [88, 80, 68, 62, 56, 52, 48, 44, 40, 36];
 const MAX_LINES = 3;
 const WIDTH_STEP = 8;
 
-function titleText(segments: Array<string>, size: number, width: number): ReactElement {
+function titleText(
+	segments: Array<string>,
+	size: number,
+	width: number,
+	trimmed: ReadonlySet<number> = new Set(),
+): ReactElement {
 	return h(
 		'div',
 		{
@@ -84,7 +90,11 @@ function titleText(segments: Array<string>, size: number, width: number): ReactE
 			color: OG_COLORS.foreground,
 			whiteSpace: 'pre',
 		},
-		segments.map((segment) => h('div', { display: 'flex' }, segment)),
+		segments.map((segment, index) => {
+			const marginLeft = trimmed.has(index) ? -leadingBracketBearing(segment) * size : 0;
+			const element = h('div', { display: 'flex', marginLeft }, segment);
+			return { ...element, key: `seg-${index}` } as ReactElement;
+		}),
 	);
 }
 
@@ -113,7 +123,7 @@ async function measureLines(
  * 行数を保ったまま最も狭い幅（text-wrap: balance 相当）を探す。
  * 長い英単語は折り返せないので、はみ出す場合はフォントを小さくして収める。
  */
-export async function fitTitle(
+async function fitSize(
 	title: string,
 ): Promise<{ segments: Array<string>; size: number; width: number; lines: number }> {
 	const segments = segmentTitle(title);
@@ -138,6 +148,36 @@ export async function fitTitle(
 		return { segments, size, width: high, lines: full.lines };
 	}
 	return { segments, ...smallest };
+}
+
+/** 折り返した結果、行頭に来た塊の index（左端が 0 の塊）。 */
+async function findLineStarts(
+	segments: Array<string>,
+	size: number,
+	width: number,
+): Promise<Set<number>> {
+	const starts = new Set<number>();
+	await satori(titleText(segments, size, width), {
+		width,
+		fonts: await loadFonts(),
+		onNodeDetected: (node) => {
+			const match = /^seg-(\d+)$/.exec(String(node.key ?? ''));
+			if (match && node.left < 0.5) starts.add(Number(match[1]));
+		},
+	});
+	return starts;
+}
+
+/** タイトルのサイズと折り返しを決め、行頭の始め括弧（左側の空き）を詰める対象も返す。 */
+export async function fitTitle(title: string) {
+	const fit = await fitSize(title);
+	const trimmed = new Set<number>();
+	if (fit.segments.some((segment) => leadingBracketBearing(segment) > 0)) {
+		for (const index of await findLineStarts(fit.segments, fit.size, fit.width)) {
+			if (leadingBracketBearing(fit.segments[index] ?? '') > 0) trimmed.add(index);
+		}
+	}
+	return { ...fit, trimmed };
 }
 
 function siteName(): ReactElement {
@@ -182,7 +222,7 @@ function card(
 					top: TITLE_BOX.top,
 					display: 'flex',
 				},
-				titleText(fit.segments, fit.size, fit.width),
+				titleText(fit.segments, fit.size, fit.width, fit.trimmed),
 			),
 			h(
 				'div',
