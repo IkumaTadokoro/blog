@@ -1,6 +1,6 @@
 ---
 title: "UI も 2 回デザインしたい"
-publishDate: 2026-12-14T21:29:56+09:00
+publishDate: 2026-12-16T21:29:56+09:00
 category: idea
 tags: ["アドベントカレンダー"]
 draft: false
