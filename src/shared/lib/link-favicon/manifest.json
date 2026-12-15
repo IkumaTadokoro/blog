@@ -218,6 +218,13 @@
 			"reason": "invalid-image",
 			"fetchedAt": "2026-12-14T13:11:07.191Z"
 		},
+		"https://bufferings.hatenablog.com": {
+			"ok": true,
+			"href": "/link-favicons/5046572f8114b6a0.png",
+			"source": "https://bufferings.hatenablog.com/icon/favicon",
+			"bytes": 1601,
+			"fetchedAt": "2026-12-15T01:24:42.563Z"
+		},
 		"https://bundler.io": {
 			"ok": true,
 			"href": "/link-favicons/6ad7ede35d985ad9.png",
@@ -673,6 +680,13 @@
 			"ok": false,
 			"reason": "timeout",
 			"fetchedAt": "2026-12-14T13:11:09.021Z"
+		},
+		"https://laiso.hatenablog.com": {
+			"ok": true,
+			"href": "/link-favicons/4478ec6947ea6905.png",
+			"source": "https://laiso.hatenablog.com/icon/favicon",
+			"bytes": 2721,
+			"fetchedAt": "2026-12-15T01:24:42.562Z"
 		},
 		"https://loosedrawing.com": {
 			"ok": true,
