@@ -4,11 +4,11 @@ body {
 
 :root {
     color-scheme: light dark;
-    --background: #edede9;
+    --background: #ffffff;
     --foreground: #1a1a1a;
-    --card: #edede9;
+    --card: #ffffff;
     --card-foreground: #1a1a1a;
-    --popover: #edede9;
+    --popover: #ffffff;
     --popover-foreground: #1a1a1a;
     --primary: 224 76% 48%;
     --primary-foreground: 210 40% 98%;

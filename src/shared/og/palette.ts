@@ -1,6 +1,6 @@
 /** デザイン A（ライト）。 */
 export const OG_COLORS = {
-	background: '#edede9',
+	background: '#ffffff',
 	foreground: '#1a1a1a',
 	muted: '#6f6d66',
 } as const;
